@@ -1,0 +1,161 @@
+# =====================================================================
+# config.yaml - SEMUA parameter mesin scalping (metode Eliz), versi baru
+# PERINGATAN: semua angka di bawah adalah HIPOTESIS, bukan hasil optimasi.
+# Jangan ubah parameter tanpa bukti statistik (backtest walk-forward / forward test).
+# =====================================================================
+
+universe:
+  top_n: 30                    # jumlah koin teratas berdasarkan volume 24 jam (USDT)
+  quote: "USDT"
+  always_load: ["BTC/USDT", "ETH/USDT"]   # selalu dimuat sebagai konteks pasar (tidak selalu dianalisis sebagai sinyal)
+  whitelist: []                # kosong = pakai Top-N. Jika diisi: hanya koin ini yang dipindai
+  blacklist: []                # koin yang tidak boleh dipindai
+  min_quote_volume_usd: 30000000   # filter likuiditas: volume 24 jam minimal (USD)
+  max_spread_pct: 0.15         # (jika tersedia) spread bid-ask maksimum
+  min_atr_pct_1h: 0.25         # ATR 1h minimal (% harga). Di bawah ini = terlalu sepi
+  max_atr_pct_1h: 6.0          # ATR 1h maksimal (% harga). Di atas ini = terlalu liar/dimanipulasi
+  stablecoins: ["USDC", "FDUSD", "TUSD", "DAI", "USDP", "BUSD", "USDE", "PYUSD", "EUR", "EURI", "AEUR", "USD1", "XUSD"]
+  exclude_patterns: ["UP", "DOWN", "BULL", "BEAR", "3L", "3S", "5L", "5S"]   # leveraged token
+
+data:
+  providers: ["binance", "bitget", "okx", "bybit", "gate"]   # urutan fallback otomatis
+  retries: 3
+  backoff_seconds: 2.0
+  timeout_seconds: 15
+  candles: {"4h": 250, "1h": 400, "15m": 500}   # jumlah candle per timeframe untuk analisis
+  max_workers: 6               # paralel pengambilan data antar-simbol
+
+timeframes:
+  htf: "4h"                    # konteks
+  setup: "1h"                  # range & level
+  trigger: "15m"               # trigger & konfirmasi
+  eval: "1m"                   # evaluasi TP/SL (urutan sentuhan harga)
+
+range:
+  lookback_bars: 120           # jumlah candle H1 yang dilihat untuk mencari range
+  exclude_recent: 6            # candle terbaru dikeluarkan dari definisi range (agar sweep terbaru tidak mengubah range)
+  swing_k: 3                   # fractal: candle kiri/kanan untuk swing high/low
+  touch_tol_atr: 0.6           # toleransi kluster "equal highs/lows" (x ATR H1)
+  min_touches: 2               # minimal sentuhan di high dan di low
+  min_bars: 24                 # durasi minimum range (candle H1)
+  width_min_pct: 1.5           # lebar range minimum (%)
+  width_max_pct: 15.0          # lebar range maksimum (%)
+  containment: 0.85            # minimal fraksi close yang berada di dalam range (bukan tren)
+  edge_frac: 0.25              # zona tepi (atas/bawah) = 25% tinggi range; sisanya = tengah (NO TRADE)
+
+levels:
+  swing_k_htf: 3
+  cluster_tol_atr: 0.5
+  max_swing_levels: 8
+  fvg_min_atr: 0.3             # ukuran minimal FVG (x ATR)
+  fib: [0.5, 0.75]             # level fib untuk pullback
+  confluence_tol_atr: 0.5      # jarak entry ke level lain agar dihitung konfluen
+
+triggers:
+  max_signal_age_bars_15m: 12  # trigger lebih tua dari ini dianggap basi (12 x 15m = 3 jam)
+  dev:                         # T1 deviation / sweep likuiditas
+    lookback_15m: 16
+    min_pen_atr: 0.1           # penetrasi minimal di luar level (x ATR H1) agar dihitung sweep
+    max_pen_atr: 2.0           # penetrasi lebih dalam dari ini = breakout, bukan deviation
+    vol_mult: 1.3              # volume candle sweep >= 1.3 x rata-rata 20 candle
+    require_volume: true       # tanpa lonjakan volume -> hanya ARMED
+    entry_offset_atr: 0.15     # entry limit sedikit sebelum level (agar lebih mudah terisi)
+    zone_atr: 0.35
+  bo:                          # T2 breakout close+volume -> retest
+    max_age_bars_1h: 10
+    min_close_atr: 0.1         # close minimal di luar level (x ATR H1)
+    vol_mult: 1.3              # breakout WAJIB bervolume
+    zone_atr: 0.4
+    entry_offset_atr: 0.1
+    fail_atr: 0.5              # close H1 kembali sedalam ini = breakout gagal
+    late_atr: 1.5              # retest sudah terjadi dan harga menjauh > ini = terlambat
+  reclaim:                     # T3 reclaim level yang sempat hilang
+    lookback_bars_1h: 14
+    min_closes_beyond: 2       # minimal 2 close H1 di sisi salah (bukan sekadar wick)
+    confirm_atr: 0.1
+    zone_atr: 0.4
+    entry_offset_atr: 0.1
+  impulse:                     # T3B momentum -> pullback ke zona fib
+    lookback_bars_1h: 48
+    min_impulse_atr: 3.0
+    min_impulse_pct: 3.0
+    retrace_min: 0.5
+    retrace_max: 0.786
+
+bias:
+  ema_period: 100              # EMA H1 untuk bias
+  long_threshold: 1.5
+  short_threshold: -1.5
+  counter_trend_min_score: 7.5 # counter-trend butuh skor lebih tinggi
+
+scoring:
+  min_score: 6.5               # sinyal di bawah ini tidak diterbitkan
+  grade_a: 8.5
+  grade_b: 7.0
+  weights:
+    trigger_base: 3.0
+    bias_aligned: 2.0
+    bias_counter: -1.5
+    volume_spike: 1.0
+    first_reaction: 1.0        # pantulan pertama lebih valid dari yang ke-2/3
+    range_touches_3: 0.5
+    confluence: 1.0
+    liquidity_proxy: 1.0       # equal highs/lows yang tersapu (PROXY, bukan heatmap)
+    ema_flip: 1.0
+    rsi_divergence: 0.5
+    obv_confirm: 0.5
+    candle_pattern: 0.5
+    rr_ideal: 0.5
+
+risk:
+  sl_atr_buffer: 0.5           # buffer SL di balik level/sweep (x ATR H1)
+  sl_pct_max: 4.0              # SL lebih lebar dari ini DIBUANG (tidak dilebarkan/dipersempit)
+  max_cost_r: 0.08             # biaya (fee+slippage) maksimum dalam R; SL terlalu sempit = biaya memakan edge -> ditolak
+  fee_pct_roundtrip: 0.08      # fee taker pulang-pergi (%)
+  slippage_pct_roundtrip: 0.04 # slippage kasar pulang-pergi (%)
+  rr_min: 1.5                  # RR minimum ke TP1 struktural
+  rr_ideal: 2.0
+  max_tp1_dist_atr: 6.0        # TP1 struktural lebih jauh dari ini (x ATR H1) bukan target scalp -> setup ditolak
+  max_tp2_dist_atr: 10.0
+  rr_counter: 2.0              # RR minimum untuk counter-trend
+  tp1_close_pct: 50            # persen posisi ditutup di TP1
+  be_offset_pct: 0.05          # SL dipindah ke entry +/- offset ini setelah TP1
+  account_usd: 1000            # contoh akun untuk kalkulator
+  risk_pct: 1.0                # contoh risiko per trade (%)
+
+signals:
+  max_active: 5
+  max_per_day: 8
+  max_pending: 3               # limit pending aktif maksimum (semua koin)
+  max_pending_per_symbol: 1
+  pending_expiry_hours: 3      # scalp: pending berlaku jam, bukan hari
+  cooldown_hours_after_sl: 6   # per koin + arah
+  dedup_zone_atr: 1.0          # zona yang sama (koin+arah) dalam jarak ini = duplikat
+  max_entry_dist_atr: 0.8      # entry limit lebih jauh dari ini (x ATR H1) dari harga = basi, tidak diterbitkan
+  max_progress_to_tp1: 0.35    # jika harga sudah menempuh >35% jarak entry->TP1, sinyal basi
+  max_overshoot_risk: 0.5      # harga sudah melewati entry ke arah SL > 50% jarak SL = ditolak
+
+gates:
+  weekend_mode: "tighten"      # off | tighten | block  (Sabtu-Minggu UTC)
+  weekend_extra_score: 1.0
+  no_trade_windows:            # waktu UTC. mode: block | tighten. VERIFIKASI tanggal di sumber resmi sebelum dipakai.
+    - {start: "2026-12-09T17:00:00Z", end: "2026-12-09T22:00:00Z", mode: "block", note: "Keputusan FOMC (verifikasi di federalreserve.gov)"}
+  tighten_extra_score: 1.0
+
+evaluation:
+  max_hold_hours: 12           # lewat ini: TIMEOUT (mark-to-market)
+  ambiguous_policy: "stop_first"   # candle 1m yang menyentuh TP & SL sekaligus dihitung SL
+
+backtest:
+  days: 45
+  step_hours: 1
+  folds: 4                     # walk-forward: periode dibagi sejumlah fold
+  symbols: ["BTC/USDT", "ETH/USDT", "SOL/USDT", "XRP/USDT", "DOGE/USDT", "ICP/USDT", "AXS/USDT", "TRUMP/USDT"]
+  min_trades: 150              # syarat kesiapan statistik
+  min_weeks: 20
+  min_profit_factor: 1.2
+  ci_z: 1.96
+  sensitivity:                 # perturbasi untuk uji sensitivitas (opsional, --sensitivity)
+    "risk.sl_atr_buffer": [0.35, 0.5, 0.7]
+    "triggers.dev.vol_mult": [1.15, 1.3, 1.5]
+    "scoring.min_score": [6.0, 6.5, 7.0]
