@@ -1,0 +1,50 @@
+name: evaluate-daily
+
+on:
+  schedule:
+    - cron: "10 0 * * *"        # tiap hari 00:10 UTC: evaluasi ulang sinyal berjalan + snapshot statistik
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: scalp-engine
+  cancel-in-progress: false
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tes
+        run: python -m unittest discover -s tests
+      - name: Evaluasi sinyal berjalan (candle 1m) + statistik
+        run: python -m src.main --evaluate-only --no-site
+      - name: Snapshot statistik harian (append-only)
+        run: python -m src.report.daily
+      - name: Commit state + snapshot
+        run: |
+          git config user.name "scalp-engine-bot"
+          git config user.email "scalp-engine-bot@users.noreply.github.com"
+          git add data/state.json data/daily_stats.json 2>/dev/null || true
+          git diff --cached --quiet && echo "Tidak ada perubahan" && exit 0
+          git commit -m "chore: evaluasi harian $(date -u +'%Y-%m-%d') [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep 5
+          done
+          echo "::warning::Push evaluasi gagal"
+      - name: Publish dashboard (jalankan run-analysis)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run run-analysis.yml --ref "${GITHUB_REF_NAME}" -R "${GITHUB_REPOSITORY}"
