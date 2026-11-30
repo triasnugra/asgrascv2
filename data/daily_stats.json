@@ -22,5 +22,29 @@
   "total_r": null,
   "ci_low": null,
   "ci_high": null
+ },
+ {
+  "date": "2026-11-30",
+  "signals": 0,
+  "counts": {
+   "TP2": 0,
+   "TP1_BE": 0,
+   "SL": 0,
+   "TIMEOUT": 0,
+   "EXPIRED": 0,
+   "CANCELED": 0,
+   "INVALID": 0,
+   "OPEN": 0,
+   "TP1": 0,
+   "PENDING": 0
+  },
+  "n": 0,
+  "status": "NO DATA",
+  "win_rate": null,
+  "avg_r": null,
+  "profit_factor": null,
+  "total_r": null,
+  "ci_low": null,
+  "ci_high": null
  }
 ]
