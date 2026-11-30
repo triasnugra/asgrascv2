@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T08:07:17+00:00",
+ "updated": "2026-11-30T12:00:39+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -9,7 +9,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "OPEN",
    "created_at": "2026-11-30T08:07:17+00:00",
    "price_at_signal": 1664.48,
    "expires_at": "2026-11-30T11:07:17+00:00",
@@ -74,6 +74,99 @@
    "bias_score": -1.0,
    "warnings": [],
    "plan_hash": "d4caa22323ae",
+   "result": {
+    "fill_time": "2026-11-30T09:11:00+00:00",
+    "fill_price": 1654.5954266085216,
+    "end_time": null,
+    "outcome": "",
+    "r": -0.0123,
+    "r_gross": 0.0503,
+    "cost_r": 0.0627,
+    "ambiguous": false,
+    "reason": "posisi terbuka (mark-to-market)",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2026-11-30T09:11:00+00:00",
+      "ev": "FILL @ 1654.5954266085216"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 232
+   }
+  },
+  "671912f42fad": {
+   "id": "671912f42fad",
+   "symbol": "SOL/USDT",
+   "direction": "SHORT",
+   "trigger": "T3B_IMPULS_PULLBACK",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-11-30T12:00:39+00:00",
+   "price_at_signal": 71.04,
+   "expires_at": "2026-11-30T15:00:39+00:00",
+   "level": 71.34625,
+   "zone": [
+    71.025,
+    71.6675
+   ],
+   "atr1": 0.7104672758401969,
+   "entry": 71.04,
+   "stop": 72.11525363792009,
+   "stop_pct": 1.5135890173424615,
+   "cost_r": 0.07928175919953113,
+   "tp1": 69.23,
+   "tp1_source": "FVG bullish",
+   "tp2": 68.0,
+   "tp2_source": "level bulat",
+   "rr1": 1.6833237630343414,
+   "rr2": 2.827239911394697,
+   "blended_rr": 2.255281837214519,
+   "tp1_close_pct": 50.0,
+   "be_stop": 71.00448,
+   "score": 7.5,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias SHORT (skor -3.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi"
+   ],
+   "bias": "SHORT",
+   "bias_score": -3.0,
+   "warnings": [],
+   "plan_hash": "c2ff5143bc1c",
    "result": {
     "fill_time": null,
     "fill_price": null,
