@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T16:00:16+00:00",
+ "updated": "2026-12-01T18:53:08+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -203,7 +203,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "TP1",
    "created_at": "2026-12-01T16:00:16+00:00",
    "price_at_signal": 847.05,
    "expires_at": "2026-12-01T19:00:16+00:00",
@@ -269,19 +269,28 @@
    "warnings": [],
    "plan_hash": "ed2c86ad42a4",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
+    "fill_time": "2026-12-01T16:01:00+00:00",
+    "fill_price": 848.88,
     "end_time": null,
     "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "r": 1.2701,
+    "r_gross": 1.3147,
+    "cost_r": 0.0447,
     "ambiguous": false,
-    "reason": "",
-    "stage": 0,
-    "events": [],
-    "mtm": false,
-    "candles_checked": 0
+    "reason": "TP1 tercapai, sisa berjalan",
+    "stage": 2,
+    "events": [
+     {
+      "t": "2026-12-01T16:01:00+00:00",
+      "ev": "FILL @ 848.88"
+     },
+     {
+      "t": "2026-12-01T18:46:00+00:00",
+      "ev": "TP1 (stop -> BE)"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 172
    }
   }
  },
