@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T15:59:47+00:00",
+ "updated": "2026-12-01T16:00:16+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -194,6 +194,94 @@
     ],
     "mtm": false,
     "candles_checked": 837
+   }
+  },
+  "6f6b9a4ec943": {
+   "id": "6f6b9a4ec943",
+   "symbol": "ZEC/USDT",
+   "direction": "LONG",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-01T16:00:16+00:00",
+   "price_at_signal": 847.05,
+   "expires_at": "2026-12-01T19:00:16+00:00",
+   "level": 841.96,
+   "zone": [
+    838.1853266073743,
+    849.5093467852514
+   ],
+   "atr1": 18.87336696312838,
+   "entry": 847.05,
+   "stop": 826.0733165184358,
+   "stop_pct": 2.476439818377206,
+   "cost_r": 0.048456659075460665,
+   "tp1": 880.0,
+   "tp1_source": "level bulat",
+   "tp2": 902.5331578947369,
+   "tp2_source": "S/R 1h x19",
+   "rr1": 1.5707916853948323,
+   "rr2": 2.6449918998634674,
+   "blended_rr": 2.10789179262915,
+   "tp1_close_pct": 50.0,
+   "be_stop": 847.473525,
+   "score": 7.5,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x3: retest + konfirmasi 15m",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x3: retest + konfirmasi 15m"
+   ],
+   "bias": "LONG",
+   "bias_score": 2.0,
+   "warnings": [],
+   "plan_hash": "ed2c86ad42a4",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
