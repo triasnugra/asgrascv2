@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T18:53:08+00:00",
+ "updated": "2026-12-02T15:25:08+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -203,7 +203,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "TP1",
+   "state": "CANCELED",
    "created_at": "2026-12-01T16:00:16+00:00",
    "price_at_signal": 847.05,
    "expires_at": "2026-12-01T19:00:16+00:00",
@@ -269,28 +269,106 @@
    "warnings": [],
    "plan_hash": "ed2c86ad42a4",
    "result": {
-    "fill_time": "2026-12-01T16:01:00+00:00",
-    "fill_price": 848.88,
-    "end_time": null,
-    "outcome": "",
-    "r": 1.2701,
-    "r_gross": 1.3147,
-    "cost_r": 0.0447,
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": "2026-12-01T22:45:00+00:00",
+    "outcome": "CANCELED",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
     "ambiguous": false,
-    "reason": "TP1 tercapai, sisa berjalan",
-    "stage": 2,
+    "reason": "gap: harga pembukaan sudah di luar SL",
+    "stage": 0,
     "events": [
      {
-      "t": "2026-12-01T16:01:00+00:00",
-      "ev": "FILL @ 848.88"
-     },
-     {
-      "t": "2026-12-01T18:46:00+00:00",
-      "ev": "TP1 (stop -> BE)"
+      "t": "2026-12-01T22:45:00+00:00",
+      "ev": "CANCELED: gap: harga pembukaan sudah di luar SL"
      }
     ],
-    "mtm": true,
-    "candles_checked": 172
+    "mtm": false,
+    "candles_checked": 1000
+   }
+  },
+  "65f8d3da81f8": {
+   "id": "65f8d3da81f8",
+   "symbol": "NEAR/USDT",
+   "direction": "LONG",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-02T15:25:08+00:00",
+   "price_at_signal": 3.091,
+   "expires_at": "2026-12-02T18:25:08+00:00",
+   "level": 3.1046250000000004,
+   "zone": [
+    3.0948266378452933,
+    3.1242217243094146
+   ],
+   "atr1": 0.048991810773535274,
+   "entry": 3.0948266378452933,
+   "stop": 3.033504094613232,
+   "stop_pct": 1.9814532575807127,
+   "cost_r": 0.06056161029330358,
+   "tp1": 3.2,
+   "tp1_source": "level bulat",
+   "tp2": 3.239,
+   "tp2_source": "FVG bearish",
+   "rr1": 1.7150848058715078,
+   "rr2": 2.3510662564844265,
+   "blended_rr": 2.033075531177967,
+   "tp1_close_pct": 50.0,
+   "be_stop": 3.096374051164216,
+   "score": 7.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 4h x8 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "FVG, level bulat, S/R",
+     "group": "level"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 4h x8 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "LONG",
+   "bias_score": 2.0,
+   "warnings": [],
+   "plan_hash": "0f0bc0deea53",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
