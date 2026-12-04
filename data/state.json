@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T01:02:05+00:00",
+ "updated": "2026-12-04T09:14:43+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -391,7 +391,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "OPEN",
+   "state": "TIMEOUT",
    "created_at": "2026-12-03T17:25:26+00:00",
    "price_at_signal": 174.1,
    "expires_at": "2026-12-03T20:25:26+00:00",
@@ -453,22 +453,26 @@
    "result": {
     "fill_time": "2026-12-03T17:26:00+00:00",
     "fill_price": 174.6,
-    "end_time": null,
-    "outcome": "",
-    "r": -0.4457,
-    "r_gross": -0.4099,
+    "end_time": "2026-12-04T05:26:00+00:00",
+    "outcome": "TIMEOUT",
+    "r": 0.4595,
+    "r_gross": 0.4953,
     "cost_r": 0.0358,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
+    "reason": "",
     "stage": 1,
     "events": [
      {
       "t": "2026-12-03T17:26:00+00:00",
       "ev": "FILL @ 174.6"
+     },
+     {
+      "t": "2026-12-04T05:26:00+00:00",
+      "ev": "TIMEOUT"
      }
     ],
-    "mtm": true,
-    "candles_checked": 456
+    "mtm": false,
+    "candles_checked": 948
    }
   },
   "5cc8d39d092d": {
@@ -565,7 +569,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "OPEN",
+   "state": "TIMEOUT",
    "created_at": "2026-12-03T17:25:26+00:00",
    "price_at_signal": 8.628,
    "expires_at": "2026-12-03T20:25:26+00:00",
@@ -627,22 +631,26 @@
    "result": {
     "fill_time": "2026-12-03T17:26:00+00:00",
     "fill_price": 8.624,
-    "end_time": null,
-    "outcome": "",
-    "r": -0.2516,
-    "r_gross": -0.217,
+    "end_time": "2026-12-04T05:26:00+00:00",
+    "outcome": "TIMEOUT",
+    "r": 0.3194,
+    "r_gross": 0.3539,
     "cost_r": 0.0346,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
+    "reason": "",
     "stage": 1,
     "events": [
      {
       "t": "2026-12-03T17:26:00+00:00",
       "ev": "FILL @ 8.624"
+     },
+     {
+      "t": "2026-12-04T05:26:00+00:00",
+      "ev": "TIMEOUT"
      }
     ],
-    "mtm": true,
-    "candles_checked": 456
+    "mtm": false,
+    "candles_checked": 948
    }
   },
   "0fbcf91ec96f": {
@@ -743,7 +751,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "TP2",
    "created_at": "2026-12-04T01:02:05+00:00",
    "price_at_signal": 4.54,
    "expires_at": "2026-12-04T04:02:05+00:00",
@@ -815,19 +823,32 @@
    "warnings": [],
    "plan_hash": "14e7b45d86a9",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
-    "end_time": null,
-    "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "fill_time": "2026-12-04T01:03:00+00:00",
+    "fill_price": 4.545,
+    "end_time": "2026-12-04T08:21:00+00:00",
+    "outcome": "TP2",
+    "r": 2.1786,
+    "r_gross": 2.2202,
+    "cost_r": 0.0416,
     "ambiguous": false,
     "reason": "",
-    "stage": 0,
-    "events": [],
+    "stage": 2,
+    "events": [
+     {
+      "t": "2026-12-04T01:03:00+00:00",
+      "ev": "FILL @ 4.545"
+     },
+     {
+      "t": "2026-12-04T07:43:00+00:00",
+      "ev": "TP1 (stop -> BE)"
+     },
+     {
+      "t": "2026-12-04T08:21:00+00:00",
+      "ev": "TP2"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 0
+    "candles_checked": 491
    }
   },
   "d4762df9a00d": {
@@ -837,7 +858,7 @@
    "trigger": "T2_BREAK_RETEST",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "EXPIRED",
    "created_at": "2026-12-04T01:02:05+00:00",
    "price_at_signal": 176.6,
    "expires_at": "2026-12-04T04:02:05+00:00",
@@ -911,17 +932,22 @@
    "result": {
     "fill_time": null,
     "fill_price": null,
-    "end_time": null,
-    "outcome": "",
+    "end_time": "2026-12-04T04:02:05+00:00",
+    "outcome": "EXPIRED",
     "r": null,
     "r_gross": null,
     "cost_r": null,
     "ambiguous": false,
-    "reason": "",
+    "reason": "pending kedaluwarsa",
     "stage": 0,
-    "events": [],
+    "events": [
+     {
+      "t": "2026-12-04T04:02:05+00:00",
+      "ev": "EXPIRED: pending kedaluwarsa"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 0
+    "candles_checked": 491
    }
   },
   "0902b0bfa631": {
@@ -931,7 +957,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "TP1",
    "created_at": "2026-12-04T01:02:05+00:00",
    "price_at_signal": 52879.8,
    "expires_at": "2026-12-04T04:02:05+00:00",
@@ -1003,19 +1029,28 @@
    "warnings": [],
    "plan_hash": "9cf75ff08b1e",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
+    "fill_time": "2026-12-04T01:09:00+00:00",
+    "fill_price": 53600.89875000001,
     "end_time": null,
     "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "r": 2.0206,
+    "r_gross": 2.072,
+    "cost_r": 0.0514,
     "ambiguous": false,
-    "reason": "",
-    "stage": 0,
-    "events": [],
-    "mtm": false,
-    "candles_checked": 0
+    "reason": "TP1 tercapai, sisa berjalan",
+    "stage": 2,
+    "events": [
+     {
+      "t": "2026-12-04T01:09:00+00:00",
+      "ev": "FILL @ 53600.89875000001"
+     },
+     {
+      "t": "2026-12-04T07:14:00+00:00",
+      "ev": "TP1 (stop -> BE)"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 491
    }
   }
  },
