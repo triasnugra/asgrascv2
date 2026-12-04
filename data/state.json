@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T09:14:43+00:00",
+ "updated": "2026-12-04T18:03:58+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -957,7 +957,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "TP1",
+   "state": "EXPIRED",
    "created_at": "2026-12-04T01:02:05+00:00",
    "price_at_signal": 52879.8,
    "expires_at": "2026-12-04T04:02:05+00:00",
@@ -1029,28 +1029,218 @@
    "warnings": [],
    "plan_hash": "9cf75ff08b1e",
    "result": {
-    "fill_time": "2026-12-04T01:09:00+00:00",
-    "fill_price": 53600.89875000001,
-    "end_time": null,
-    "outcome": "",
-    "r": 2.0206,
-    "r_gross": 2.072,
-    "cost_r": 0.0514,
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": "2026-12-04T04:02:05+00:00",
+    "outcome": "EXPIRED",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
     "ambiguous": false,
-    "reason": "TP1 tercapai, sisa berjalan",
-    "stage": 2,
+    "reason": "pending kedaluwarsa",
+    "stage": 0,
     "events": [
      {
-      "t": "2026-12-04T01:09:00+00:00",
-      "ev": "FILL @ 53600.89875000001"
-     },
-     {
-      "t": "2026-12-04T07:14:00+00:00",
-      "ev": "TP1 (stop -> BE)"
+      "t": "2026-12-04T04:02:05+00:00",
+      "ev": "EXPIRED: pending kedaluwarsa"
      }
     ],
-    "mtm": true,
-    "candles_checked": 491
+    "mtm": false,
+    "candles_checked": 1000
+   }
+  },
+  "3f573a09e61c": {
+   "id": "3f573a09e61c",
+   "symbol": "NEAR/USDT",
+   "direction": "SHORT",
+   "trigger": "T3B_IMPULS_PULLBACK",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-04T18:03:58+00:00",
+   "price_at_signal": 3.17,
+   "expires_at": "2026-12-04T21:03:58+00:00",
+   "level": 3.192625,
+   "zone": [
+    3.1535,
+    3.23175
+   ],
+   "atr1": 0.0972457314343233,
+   "entry": 3.17,
+   "stop": 3.2916408657171616,
+   "stop_pct": 3.8372512844530506,
+   "cost_r": 0.031272385127914394,
+   "tp1": 2.9000000000000004,
+   "tp1_source": "level bulat",
+   "tp2": 2.714,
+   "tp2_source": "S/R 1h x1",
+   "rr1": 2.219648786681618,
+   "rr2": 3.7487401730622936,
+   "blended_rr": 2.984194479871956,
+   "tp1_close_pct": 50.0,
+   "be_stop": 3.168415,
+   "score": 9.0,
+   "max_score": 12.5,
+   "grade": "A",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias SHORT (skor -3.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "FVG, level bulat",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 2.22",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi"
+   ],
+   "bias": "SHORT",
+   "bias_score": -3.0,
+   "warnings": [],
+   "plan_hash": "e740094a8c21",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
+   }
+  },
+  "d3d99533994f": {
+   "id": "d3d99533994f",
+   "symbol": "ETH/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-04T18:03:58+00:00",
+   "price_at_signal": 1552.92,
+   "expires_at": "2026-12-04T21:03:58+00:00",
+   "level": 1564.19,
+   "zone": [
+    1553.7345622301227,
+    1569.4177188849387
+   ],
+   "atr1": 26.138594424693263,
+   "entry": 1553.7345622301227,
+   "stop": 1610.9392972123464,
+   "stop_pct": 3.6817572558929257,
+   "cost_r": 0.03259313193664006,
+   "tp1": 1400.0,
+   "tp1_source": "level bulat",
+   "tp2": 1300.0,
+   "tp2_source": "level bulat",
+   "rr1": 2.6874447067693867,
+   "rr2": 4.4355517477525295,
+   "blended_rr": 3.561498227260958,
+   "tp1_close_pct": 50.0,
+   "be_stop": 1552.9576949490076,
+   "score": 8.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x1 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias SHORT (skor -4.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "S/R",
+     "group": "level"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 2.69",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x1 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "SHORT",
+   "bias_score": -4.0,
+   "warnings": [],
+   "plan_hash": "4c50e39cea4c",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
