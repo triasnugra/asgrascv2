@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08T10:52:16+00:00",
+ "updated": "2026-12-08T10:52:54+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -1366,6 +1366,88 @@
     ],
     "mtm": false,
     "candles_checked": 840
+   }
+  },
+  "378b54e59e71": {
+   "id": "378b54e59e71",
+   "symbol": "BTC/USDT",
+   "direction": "SHORT",
+   "trigger": "T3B_IMPULS_PULLBACK",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-08T10:52:54+00:00",
+   "price_at_signal": 47358.93,
+   "expires_at": "2026-12-08T13:52:54+00:00",
+   "level": 47754.3475,
+   "zone": [
+    47416.81,
+    48091.885
+   ],
+   "atr1": 595.3557605839992,
+   "entry": 47416.81,
+   "stop": 48486.773680292004,
+   "stop_pct": 2.256507091666451,
+   "cost_r": 0.05317953594880081,
+   "tp1": 45724.0,
+   "tp1_source": "FVG bullish",
+   "tp2": 45000.0,
+   "tp2_source": "level bulat",
+   "rr1": 1.5821191234622172,
+   "rr2": 2.2587776057411775,
+   "blended_rr": 1.9204483646016972,
+   "tp1_close_pct": 50.0,
+   "be_stop": 47393.101595,
+   "score": 7.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias SHORT (skor -2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat",
+     "group": "level"
+    }
+   ],
+   "reasons": [
+    "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi"
+   ],
+   "bias": "SHORT",
+   "bias_score": -2.0,
+   "warnings": [],
+   "plan_hash": "b83cdfd041de",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
