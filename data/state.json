@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08T10:52:54+00:00",
+ "updated": "2026-12-08T13:42:10+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -1375,7 +1375,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "OPEN",
    "created_at": "2026-12-08T10:52:54+00:00",
    "price_at_signal": 47358.93,
    "expires_at": "2026-12-08T13:52:54+00:00",
@@ -1435,19 +1435,24 @@
    "warnings": [],
    "plan_hash": "b83cdfd041de",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
+    "fill_time": "2026-12-08T10:53:00+00:00",
+    "fill_price": 47477.59,
     "end_time": null,
     "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "r": -0.3021,
+    "r_gross": -0.2457,
+    "cost_r": 0.0565,
     "ambiguous": false,
-    "reason": "",
-    "stage": 0,
-    "events": [],
-    "mtm": false,
-    "candles_checked": 0
+    "reason": "posisi terbuka (mark-to-market)",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2026-12-08T10:53:00+00:00",
+      "ev": "FILL @ 47477.59"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 169
    }
   }
  },
