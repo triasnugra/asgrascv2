@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T11:10:46+00:00",
+ "updated": "2026-12-09T11:11:14+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -1457,6 +1457,94 @@
     ],
     "mtm": false,
     "candles_checked": 807
+   }
+  },
+  "2fae9712c596": {
+   "id": "2fae9712c596",
+   "symbol": "BTC/USDT",
+   "direction": "LONG",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "PENDING LIMIT",
+   "state": "PENDING",
+   "created_at": "2026-12-09T11:11:14+00:00",
+   "price_at_signal": 48575.02,
+   "expires_at": "2026-12-09T14:11:14+00:00",
+   "level": 48100.942500000005,
+   "zone": [
+    47987.24906644156,
+    48328.3293671169
+   ],
+   "atr1": 568.4671677922338,
+   "entry": 48157.78921677923,
+   "stop": 47148.916416103886,
+   "stop_pct": 2.09493171734684,
+   "cost_r": 0.05728110324854689,
+   "tp1": 49726.0,
+   "tp1_source": "FVG bearish",
+   "tp2": 50288.87,
+   "tp2_source": "FVG bearish",
+   "rr1": 1.5544187356136485,
+   "rr2": 2.1123384254132094,
+   "blended_rr": 1.833378580513429,
+   "tp1_close_pct": 50.0,
+   "be_stop": 48181.86811138762,
+   "score": 8.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim range high (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +1.5)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "FVG, level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "reclaim range high (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "LONG",
+   "bias_score": 1.5,
+   "warnings": [],
+   "plan_hash": "8558c661bcf5",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
