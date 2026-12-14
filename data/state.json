@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T13:56:19+00:00",
+ "updated": "2026-12-14T13:56:47+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -1649,6 +1649,100 @@
     ],
     "mtm": false,
     "candles_checked": 229
+   }
+  },
+  "3ee31935a2c5": {
+   "id": "3ee31935a2c5",
+   "symbol": "ZEC/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "PENDING LIMIT",
+   "state": "PENDING",
+   "created_at": "2026-12-14T13:56:47+00:00",
+   "price_at_signal": 707.88,
+   "expires_at": "2026-12-14T16:56:47+00:00",
+   "level": 713.487142857143,
+   "zone": [
+    709.8128414782839,
+    715.3242935465726
+   ],
+   "atr1": 9.18575344714796,
+   "entry": 712.5685675124282,
+   "stop": 723.582876723574,
+   "stop_pct": 1.5457192070086236,
+   "cost_r": 0.07763376391772461,
+   "tp1": 690.0,
+   "tp1_source": "level bulat",
+   "tp2": 683.2760000000001,
+   "tp2_source": "S/R 4h x5",
+   "rr1": 2.0490225106074007,
+   "rr2": 2.659501104507384,
+   "blended_rr": 2.3542618075573927,
+   "tp1_close_pct": 50.0,
+   "be_stop": 712.212283228672,
+   "score": 8.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x14 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias SHORT (skor -3.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 2.05",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x14 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "SHORT",
+   "bias_score": -3.0,
+   "warnings": [],
+   "plan_hash": "12389286ef3d",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
