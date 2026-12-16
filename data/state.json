@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16T14:25:12+00:00",
+ "updated": "2026-12-16T22:16:06+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -1757,7 +1757,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "EXPIRED",
    "created_at": "2026-12-16T14:25:12+00:00",
    "price_at_signal": 425.84,
    "expires_at": "2026-12-16T17:25:12+00:00",
@@ -1840,6 +1840,93 @@
    "bias_score": -4.0,
    "warnings": [],
    "plan_hash": "c5c129d0885a",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": "2026-12-16T17:25:12+00:00",
+    "outcome": "EXPIRED",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "pending kedaluwarsa",
+    "stage": 0,
+    "events": [
+     {
+      "t": "2026-12-16T17:25:12+00:00",
+      "ev": "EXPIRED: pending kedaluwarsa"
+     }
+    ],
+    "mtm": false,
+    "candles_checked": 470
+   }
+  },
+  "008907e2a17e": {
+   "id": "008907e2a17e",
+   "symbol": "SOL/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "PENDING LIMIT",
+   "state": "PENDING",
+   "created_at": "2026-12-16T22:16:06+00:00",
+   "price_at_signal": 54.29,
+   "expires_at": "2026-12-17T01:16:06+00:00",
+   "level": 54.694,
+   "zone": [
+    54.4324485066634,
+    54.82477574666831
+   ],
+   "atr1": 0.6538787333415166,
+   "entry": 54.62861212666585,
+   "stop": 56.016939366670755,
+   "stop_pct": 2.541392112956905,
+   "cost_r": 0.04721821531915444,
+   "tp1": 52.0,
+   "tp1_source": "level bulat",
+   "tp2": 51.0,
+   "tp2_source": "level bulat",
+   "rr1": 1.8933663843234556,
+   "rr2": 2.6136576608934283,
+   "blended_rr": 2.253512022608442,
+   "tp1_close_pct": 50.0,
+   "be_stop": 54.60129782060252,
+   "score": 7.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x5 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias SHORT (skor -4.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "FVG, level bulat, S/R",
+     "group": "level"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x5 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "SHORT",
+   "bias_score": -4.0,
+   "warnings": [],
+   "plan_hash": "eeef6289f11e",
    "result": {
     "fill_time": null,
     "fill_price": null,
