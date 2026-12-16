@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16T11:43:09+00:00",
+ "updated": "2026-12-16T14:25:12+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -1748,6 +1748,112 @@
     ],
     "mtm": false,
     "candles_checked": 1000
+   }
+  },
+  "702a1e6e2da7": {
+   "id": "702a1e6e2da7",
+   "symbol": "BNB/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "PENDING LIMIT",
+   "state": "PENDING",
+   "created_at": "2026-12-16T14:25:12+00:00",
+   "price_at_signal": 425.84,
+   "expires_at": "2026-12-16T17:25:12+00:00",
+   "level": 428.77,
+   "zone": [
+    427.11099970703833,
+    429.5995001464808
+   ],
+   "atr1": 4.147500732404079,
+   "entry": 428.3552499267596,
+   "stop": 435.23375036620206,
+   "stop_pct": 1.6057934251111783,
+   "cost_r": 0.07472941296399424,
+   "tp1": 410.0,
+   "tp1_source": "level bulat",
+   "tp2": 400.0,
+   "tp2_source": "level bulat",
+   "rr1": 2.668495857252193,
+   "rr2": 4.1223010998394205,
+   "blended_rr": 3.3953984785458067,
+   "tp1_close_pct": 50.0,
+   "be_stop": 428.1410723017962,
+   "score": 9.5,
+   "max_score": 12.5,
+   "grade": "A",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x3 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias SHORT (skor -4.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "pola candle",
+     "points": 0.5,
+     "note": "bear_engulf",
+     "group": "indikator"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 2.67",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x3 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "SHORT",
+   "bias_score": -4.0,
+   "warnings": [],
+   "plan_hash": "c5c129d0885a",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
