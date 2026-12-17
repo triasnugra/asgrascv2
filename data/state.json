@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T05:43:45+00:00",
+ "updated": "2026-12-17T05:44:14+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -1932,8 +1932,8 @@
     "fill_price": 54.62861212666585,
     "end_time": null,
     "outcome": "",
-    "r": -0.8405,
-    "r_gross": -0.7933,
+    "r": -0.8117,
+    "r_gross": -0.7645,
     "cost_r": 0.0472,
     "ambiguous": false,
     "reason": "posisi terbuka (mark-to-market)",
@@ -1945,7 +1945,7 @@
      }
     ],
     "mtm": true,
-    "candles_checked": 446
+    "candles_checked": 447
    }
   },
   "61f4c8287119": {
@@ -2019,8 +2019,8 @@
     "fill_price": 44934.06,
     "end_time": null,
     "outcome": "",
-    "r": -0.3181,
-    "r_gross": -0.2466,
+    "r": -0.2977,
+    "r_gross": -0.2263,
     "cost_r": 0.0714,
     "ambiguous": false,
     "reason": "posisi terbuka (mark-to-market)",
@@ -2032,7 +2032,7 @@
      }
     ],
     "mtm": true,
-    "candles_checked": 183
+    "candles_checked": 184
    }
   }
  },
