@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T02:39:24+00:00",
+ "updated": "2026-12-17T05:43:45+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -1932,8 +1932,8 @@
     "fill_price": 54.62861212666585,
     "end_time": null,
     "outcome": "",
-    "r": -0.6028,
-    "r_gross": -0.5556,
+    "r": -0.8405,
+    "r_gross": -0.7933,
     "cost_r": 0.0472,
     "ambiguous": false,
     "reason": "posisi terbuka (mark-to-market)",
@@ -1945,7 +1945,7 @@
      }
     ],
     "mtm": true,
-    "candles_checked": 262
+    "candles_checked": 446
    }
   },
   "61f4c8287119": {
@@ -1955,7 +1955,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "OPEN",
    "created_at": "2026-12-17T02:39:24+00:00",
    "price_at_signal": 44806.83,
    "expires_at": "2026-12-17T05:39:24+00:00",
@@ -2015,19 +2015,24 @@
    "warnings": [],
    "plan_hash": "3a3889458e0f",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
+    "fill_time": "2026-12-17T02:40:00+00:00",
+    "fill_price": 44934.06,
     "end_time": null,
     "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "r": -0.3181,
+    "r_gross": -0.2466,
+    "cost_r": 0.0714,
     "ambiguous": false,
-    "reason": "",
-    "stage": 0,
-    "events": [],
-    "mtm": false,
-    "candles_checked": 0
+    "reason": "posisi terbuka (mark-to-market)",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2026-12-17T02:40:00+00:00",
+      "ev": "FILL @ 44934.06"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 183
    }
   }
  },
