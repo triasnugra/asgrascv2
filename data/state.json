@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T05:44:14+00:00",
+ "updated": "2026-12-17T08:53:45+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -1868,7 +1868,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "OPEN",
+   "state": "SL",
    "created_at": "2026-12-16T22:16:06+00:00",
    "price_at_signal": 54.29,
    "expires_at": "2026-12-17T01:16:06+00:00",
@@ -1930,22 +1930,26 @@
    "result": {
     "fill_time": "2026-12-16T22:32:00+00:00",
     "fill_price": 54.62861212666585,
-    "end_time": null,
-    "outcome": "",
-    "r": -0.8117,
-    "r_gross": -0.7645,
+    "end_time": "2026-12-17T06:53:00+00:00",
+    "outcome": "SL",
+    "r": -1.0472,
+    "r_gross": -1.0,
     "cost_r": 0.0472,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
+    "reason": "",
     "stage": 1,
     "events": [
      {
       "t": "2026-12-16T22:32:00+00:00",
       "ev": "FILL @ 54.62861212666585"
+     },
+     {
+      "t": "2026-12-17T06:53:00+00:00",
+      "ev": "SL"
      }
     ],
-    "mtm": true,
-    "candles_checked": 447
+    "mtm": false,
+    "candles_checked": 636
    }
   },
   "61f4c8287119": {
@@ -2019,8 +2023,8 @@
     "fill_price": 44934.06,
     "end_time": null,
     "outcome": "",
-    "r": -0.2977,
-    "r_gross": -0.2263,
+    "r": -0.3392,
+    "r_gross": -0.2678,
     "cost_r": 0.0714,
     "ambiguous": false,
     "reason": "posisi terbuka (mark-to-market)",
@@ -2032,7 +2036,7 @@
      }
     ],
     "mtm": true,
-    "candles_checked": 184
+    "candles_checked": 373
    }
   }
  },
