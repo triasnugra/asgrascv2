@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T19:59:08+00:00",
+ "updated": "2026-12-17T23:28:04+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -2041,6 +2041,88 @@
     ],
     "mtm": false,
     "candles_checked": 775
+   }
+  },
+  "828ce28e8095": {
+   "id": "828ce28e8095",
+   "symbol": "NEAR/USDT",
+   "direction": "SHORT",
+   "trigger": "T3B_IMPULS_PULLBACK",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-17T23:28:04+00:00",
+   "price_at_signal": 2.29,
+   "expires_at": "2026-12-18T02:28:04+00:00",
+   "level": 2.2815000000000003,
+   "zone": [
+    2.249,
+    2.314
+   ],
+   "atr1": 0.03283587846013012,
+   "entry": 2.29,
+   "stop": 2.339777939230065,
+   "stop_pct": 2.1737091366840615,
+   "cost_r": 0.055205178087007985,
+   "tp1": 2.2,
+   "tp1_source": "level bulat",
+   "tp2": 2.1,
+   "tp2_source": "level bulat",
+   "rr1": 1.8080298500111756,
+   "rr2": 3.816951905579153,
+   "blended_rr": 2.812490877795164,
+   "tp1_close_pct": 50.0,
+   "be_stop": 2.288855,
+   "score": 6.5,
+   "max_score": 12.5,
+   "grade": "C",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias SHORT (skor -2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi"
+   ],
+   "bias": "SHORT",
+   "bias_score": -2.0,
+   "warnings": [],
+   "plan_hash": "b42fc3f4a410",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
