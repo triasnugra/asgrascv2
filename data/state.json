@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18T05:11:33+00:00",
+ "updated": "2026-12-18T08:48:29+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -2114,8 +2114,8 @@
     "fill_price": 2.271,
     "end_time": null,
     "outcome": "",
-    "r": 0.3529,
-    "r_gross": 0.3926,
+    "r": 0.2512,
+    "r_gross": 0.2908,
     "cost_r": 0.0396,
     "ambiguous": false,
     "reason": "posisi terbuka (mark-to-market)",
@@ -2127,7 +2127,95 @@
      }
     ],
     "mtm": true,
-    "candles_checked": 342
+    "candles_checked": 559
+   }
+  },
+  "4f65e8e861b3": {
+   "id": "4f65e8e861b3",
+   "symbol": "BNB/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-18T08:48:29+00:00",
+   "price_at_signal": 432.3,
+   "expires_at": "2026-12-18T11:48:29+00:00",
+   "level": 434.21,
+   "zone": [
+    432.63178371310784,
+    434.99910814344605
+   ],
+   "atr1": 3.9455407172304273,
+   "entry": 432.63178371310784,
+   "stop": 442.9727703586152,
+   "stop_pct": 2.390251256335067,
+   "cost_r": 0.05020392717374575,
+   "tp1": 416.84000000000003,
+   "tp1_source": "S/R 1h x2",
+   "tp2": 410.0,
+   "tp2_source": "level bulat",
+   "rr1": 1.5271060929150824,
+   "rr2": 2.1885516816657127,
+   "blended_rr": 1.8578288872903976,
+   "tp1_close_pct": 50.0,
+   "be_stop": 432.4154678212513,
+   "score": 6.5,
+   "max_score": 12.5,
+   "grade": "C",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x16 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "S/R",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x16 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "NEUTRAL",
+   "bias_score": -1.0,
+   "warnings": [],
+   "plan_hash": "a860747ac34c",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
