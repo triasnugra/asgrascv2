@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18T20:04:43+00:00",
+ "updated": "2026-12-18T23:41:34+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -2229,6 +2229,106 @@
     ],
     "mtm": false,
     "candles_checked": 675
+   }
+  },
+  "7c5e08196265": {
+   "id": "7c5e08196265",
+   "symbol": "HYPE/USDT",
+   "direction": "LONG",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "PENDING LIMIT",
+   "state": "PENDING",
+   "created_at": "2026-12-18T23:41:34+00:00",
+   "price_at_signal": 66.56,
+   "expires_at": "2026-12-19T02:41:34+00:00",
+   "level": 65.93,
+   "zone": [
+    65.75146398298659,
+    66.28707203402683
+   ],
+   "atr1": 0.8926800850670846,
+   "entry": 66.01926800850671,
+   "stop": 64.59365995746646,
+   "stop_pct": 2.159381789656566,
+   "cost_r": 0.055571460579504614,
+   "tp1": 69.0,
+   "tp1_source": "level bulat",
+   "tp2": 70.0,
+   "tp2_source": "level bulat",
+   "rr1": 2.090849577707046,
+   "rr2": 2.7923046510494745,
+   "blended_rr": 2.4415771143782603,
+   "tp1_close_pct": 50.0,
+   "be_stop": 66.05227764251097,
+   "score": 9.0,
+   "max_score": 12.5,
+   "grade": "A",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x1 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 2.09",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x1 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "LONG",
+   "bias_score": 2.0,
+   "warnings": [],
+   "plan_hash": "76392fc7c300",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
