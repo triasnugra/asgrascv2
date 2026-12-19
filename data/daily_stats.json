@@ -454,5 +454,29 @@
   "total_r": 4.3804,
   "ci_low": -0.4815557514557156,
   "ci_high": 1.2116224181223822
+ },
+ {
+  "date": "2026-12-19",
+  "signals": 24,
+  "counts": {
+   "TP2": 4,
+   "TP1_BE": 0,
+   "SL": 6,
+   "TIMEOUT": 4,
+   "EXPIRED": 6,
+   "CANCELED": 3,
+   "INVALID": 0,
+   "OPEN": 1,
+   "TP1": 0,
+   "PENDING": 0
+  },
+  "n": 14,
+  "status": "UNVERIFIABLE",
+  "win_rate": 0.5,
+  "avg_r": 0.2640571428571428,
+  "profit_factor": 1.574724437603967,
+  "total_r": 3.6967999999999996,
+  "ci_low": -0.4836935056808061,
+  "ci_high": 1.0118077913950918
  }
 ]
