@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T05:01:00+00:00",
+ "updated": "2026-12-19T08:37:45+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -2320,8 +2320,8 @@
     "fill_price": 66.01926800850671,
     "end_time": null,
     "outcome": "",
-    "r": -0.048,
-    "r_gross": 0.0075,
+    "r": 0.3027,
+    "r_gross": 0.3583,
     "cost_r": 0.0556,
     "ambiguous": false,
     "reason": "posisi terbuka (mark-to-market)",
@@ -2333,7 +2333,7 @@
      }
     ],
     "mtm": true,
-    "candles_checked": 319
+    "candles_checked": 535
    }
   },
   "347b6d68cf5d": {
@@ -2343,7 +2343,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "EXPIRED",
    "created_at": "2026-12-19T05:01:00+00:00",
    "price_at_signal": 1556.67,
    "expires_at": "2026-12-19T08:01:00+00:00",
@@ -2413,17 +2413,22 @@
    "result": {
     "fill_time": null,
     "fill_price": null,
-    "end_time": null,
-    "outcome": "",
+    "end_time": "2026-12-19T08:01:00+00:00",
+    "outcome": "EXPIRED",
     "r": null,
     "r_gross": null,
     "cost_r": null,
     "ambiguous": false,
-    "reason": "",
+    "reason": "pending kedaluwarsa",
     "stage": 0,
-    "events": [],
+    "events": [
+     {
+      "t": "2026-12-19T08:01:00+00:00",
+      "ev": "EXPIRED: pending kedaluwarsa"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 0
+    "candles_checked": 216
    }
   },
   "be3990dee7c8": {
@@ -2433,7 +2438,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "EXPIRED",
    "created_at": "2026-12-19T05:01:00+00:00",
    "price_at_signal": 679.9,
    "expires_at": "2026-12-19T08:01:00+00:00",
@@ -2503,17 +2508,22 @@
    "result": {
     "fill_time": null,
     "fill_price": null,
-    "end_time": null,
-    "outcome": "",
+    "end_time": "2026-12-19T08:01:00+00:00",
+    "outcome": "EXPIRED",
     "r": null,
     "r_gross": null,
     "cost_r": null,
     "ambiguous": false,
-    "reason": "",
+    "reason": "pending kedaluwarsa",
     "stage": 0,
-    "events": [],
+    "events": [
+     {
+      "t": "2026-12-19T08:01:00+00:00",
+      "ev": "EXPIRED: pending kedaluwarsa"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 0
+    "candles_checked": 216
    }
   },
   "560b9c38b323": {
@@ -2523,7 +2533,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "EXPIRED",
    "created_at": "2026-12-19T05:01:00+00:00",
    "price_at_signal": 0.7911,
    "expires_at": "2026-12-19T08:01:00+00:00",
@@ -2593,17 +2603,22 @@
    "result": {
     "fill_time": null,
     "fill_price": null,
-    "end_time": null,
-    "outcome": "",
+    "end_time": "2026-12-19T08:01:00+00:00",
+    "outcome": "EXPIRED",
     "r": null,
     "r_gross": null,
     "cost_r": null,
     "ambiguous": false,
-    "reason": "",
+    "reason": "pending kedaluwarsa",
     "stage": 0,
-    "events": [],
+    "events": [
+     {
+      "t": "2026-12-19T08:01:00+00:00",
+      "ev": "EXPIRED: pending kedaluwarsa"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 0
+    "candles_checked": 216
    }
   }
  },
