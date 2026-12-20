@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20T20:02:42+00:00",
+ "updated": "2026-12-20T23:31:02+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -2623,6 +2623,114 @@
     ],
     "mtm": false,
     "candles_checked": 216
+   }
+  },
+  "1f7d90448fcc": {
+   "id": "1f7d90448fcc",
+   "symbol": "XRP/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-20T23:31:02+00:00",
+   "price_at_signal": 0.7761,
+   "expires_at": "2026-12-21T02:31:02+00:00",
+   "level": 0.7777333333333334,
+   "zone": [
+    0.7748858949280353,
+    0.7791570525359824
+   ],
+   "atr1": 0.007118596013245134,
+   "entry": 0.7761,
+   "stop": 0.7939592980066226,
+   "stop_pct": 2.301159387530287,
+   "cost_r": 0.05214762638792685,
+   "tp1": 0.7399,
+   "tp1_source": "FVG bullish",
+   "tp2": 0.7267,
+   "tp2_source": "S/R 1h x1",
+   "rr1": 2.0269553700585754,
+   "rr2": 2.7660661679804863,
+   "blended_rr": 2.396510769019531,
+   "tp1_close_pct": 50.0,
+   "be_stop": 0.77571195,
+   "score": 9.5,
+   "max_score": 12.5,
+   "grade": "A",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 4h x3: retest + konfirmasi 15m",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias SHORT (skor -1.5)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "pola candle",
+     "points": 0.5,
+     "note": "bear_pin",
+     "group": "indikator"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 2.03",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 4h x3: retest + konfirmasi 15m"
+   ],
+   "bias": "SHORT",
+   "bias_score": -1.5,
+   "warnings": [
+    "gate: akhir pekan (volume rendah) mode=tighten"
+   ],
+   "plan_hash": "7adf2b494378",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
