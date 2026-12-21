@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T09:41:47+00:00",
+ "updated": "2026-12-21T19:28:57+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -2632,7 +2632,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "OPEN",
+   "state": "TIMEOUT",
    "created_at": "2026-12-20T23:31:02+00:00",
    "price_at_signal": 0.7761,
    "expires_at": "2026-12-21T02:31:02+00:00",
@@ -2718,24 +2718,28 @@
    ],
    "plan_hash": "7adf2b494378",
    "result": {
-    "fill_time": "2026-12-20T23:32:00+00:00",
-    "fill_price": 0.7761,
-    "end_time": null,
-    "outcome": "",
-    "r": 0.6534,
-    "r_gross": 0.7055,
-    "cost_r": 0.0521,
+    "fill_time": "2026-12-21T02:49:00+00:00",
+    "fill_price": 0.767,
+    "end_time": "2026-12-21T14:49:00+00:00",
+    "outcome": "TIMEOUT",
+    "r": 0.6595,
+    "r_gross": 0.6936,
+    "cost_r": 0.0341,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
+    "reason": "",
     "stage": 1,
     "events": [
      {
-      "t": "2026-12-20T23:32:00+00:00",
-      "ev": "FILL @ 0.7761"
+      "t": "2026-12-21T02:49:00+00:00",
+      "ev": "FILL @ 0.767"
+     },
+     {
+      "t": "2026-12-21T14:49:00+00:00",
+      "ev": "TIMEOUT"
      }
     ],
-    "mtm": true,
-    "candles_checked": 609
+    "mtm": false,
+    "candles_checked": 1000
    }
   },
   "72de15dbad3f": {
@@ -2745,7 +2749,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "OPEN",
+   "state": "TIMEOUT",
    "created_at": "2026-12-21T05:27:04+00:00",
    "price_at_signal": 1507.12,
    "expires_at": "2026-12-21T08:27:04+00:00",
@@ -2831,22 +2835,26 @@
    "result": {
     "fill_time": "2026-12-21T05:28:00+00:00",
     "fill_price": 1508.25,
-    "end_time": null,
-    "outcome": "",
-    "r": 0.1813,
-    "r_gross": 0.2236,
+    "end_time": "2026-12-21T17:28:00+00:00",
+    "outcome": "TIMEOUT",
+    "r": 0.6639,
+    "r_gross": 0.7062,
     "cost_r": 0.0423,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
+    "reason": "",
     "stage": 1,
     "events": [
      {
       "t": "2026-12-21T05:28:00+00:00",
       "ev": "FILL @ 1508.25"
+     },
+     {
+      "t": "2026-12-21T17:28:00+00:00",
+      "ev": "TIMEOUT"
      }
     ],
-    "mtm": true,
-    "candles_checked": 253
+    "mtm": false,
+    "candles_checked": 841
    }
   },
   "0920d3978edd": {
@@ -2856,7 +2864,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "EXPIRED",
    "created_at": "2026-12-21T09:41:47+00:00",
    "price_at_signal": 57.98,
    "expires_at": "2026-12-21T12:41:47+00:00",
@@ -2930,17 +2938,22 @@
    "result": {
     "fill_time": null,
     "fill_price": null,
-    "end_time": null,
-    "outcome": "",
+    "end_time": "2026-12-21T12:41:47+00:00",
+    "outcome": "EXPIRED",
     "r": null,
     "r_gross": null,
     "cost_r": null,
     "ambiguous": false,
-    "reason": "",
+    "reason": "pending kedaluwarsa",
     "stage": 0,
-    "events": [],
+    "events": [
+     {
+      "t": "2026-12-21T12:41:47+00:00",
+      "ev": "EXPIRED: pending kedaluwarsa"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 0
+    "candles_checked": 587
    }
   },
   "840e2ec3bc91": {
@@ -2950,7 +2963,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "OPEN",
    "created_at": "2026-12-21T09:41:47+00:00",
    "price_at_signal": 0.7617,
    "expires_at": "2026-12-21T12:41:47+00:00",
@@ -3016,19 +3029,24 @@
    "warnings": [],
    "plan_hash": "0b58bfc197cf",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
+    "fill_time": "2026-12-21T09:42:00+00:00",
+    "fill_price": 0.7635,
     "end_time": null,
     "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "r": 1.1667,
+    "r_gross": 1.2381,
+    "cost_r": 0.0713,
     "ambiguous": false,
-    "reason": "",
-    "stage": 0,
-    "events": [],
-    "mtm": false,
-    "candles_checked": 0
+    "reason": "posisi terbuka (mark-to-market)",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2026-12-21T09:42:00+00:00",
+      "ev": "FILL @ 0.7635"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 587
    }
   }
  },
