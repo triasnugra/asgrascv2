@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T05:26:36+00:00",
+ "updated": "2026-12-21T05:27:04+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -2722,8 +2722,8 @@
     "fill_price": 0.7761,
     "end_time": null,
     "outcome": "",
-    "r": 0.4406,
-    "r_gross": 0.4927,
+    "r": 0.435,
+    "r_gross": 0.4871,
     "cost_r": 0.0521,
     "ambiguous": false,
     "reason": "posisi terbuka (mark-to-market)",
@@ -2735,7 +2735,113 @@
      }
     ],
     "mtm": true,
-    "candles_checked": 354
+    "candles_checked": 355
+   }
+  },
+  "72de15dbad3f": {
+   "id": "72de15dbad3f",
+   "symbol": "ETH/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-21T05:27:04+00:00",
+   "price_at_signal": 1507.12,
+   "expires_at": "2026-12-21T08:27:04+00:00",
+   "level": 1513.984,
+   "zone": [
+    1507.3624202772828,
+    1517.2947898613586
+   ],
+   "atr1": 16.553949306793033,
+   "entry": 1507.3624202772828,
+   "stop": 1551.0569746533965,
+   "stop_pct": 2.8987424516047056,
+   "cost_r": 0.04139726174485408,
+   "tp1": 1417.3049999999998,
+   "tp1_source": "range low",
+   "tp2": 1388.4,
+   "tp2_source": "FVG bullish",
+   "rr1": 2.0610673701369566,
+   "rr2": 2.722591452776442,
+   "blended_rr": 2.3918294114566994,
+   "tp1_close_pct": 50.0,
+   "be_stop": 1506.6087390671441,
+   "score": 8.5,
+   "max_score": 12.5,
+   "grade": "A",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x5 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "S/R",
+     "group": "level"
+    },
+    {
+     "label": "target = kolam likuiditas (equal highs/lows)",
+     "points": 1.0,
+     "note": "PROXY, bukan heatmap",
+     "group": "likuiditas"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "pola candle",
+     "points": 0.5,
+     "note": "bear_engulf",
+     "group": "indikator"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 2.06",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x5 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "NEUTRAL",
+   "bias_score": -1.0,
+   "warnings": [],
+   "plan_hash": "50c937631d1d",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
