@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T19:28:57+00:00",
+ "updated": "2026-12-22T01:45:28+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -2963,7 +2963,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "OPEN",
+   "state": "TIMEOUT",
    "created_at": "2026-12-21T09:41:47+00:00",
    "price_at_signal": 0.7617,
    "expires_at": "2026-12-21T12:41:47+00:00",
@@ -3031,22 +3031,120 @@
    "result": {
     "fill_time": "2026-12-21T09:42:00+00:00",
     "fill_price": 0.7635,
-    "end_time": null,
-    "outcome": "",
-    "r": 1.1667,
-    "r_gross": 1.2381,
+    "end_time": "2026-12-21T21:42:00+00:00",
+    "outcome": "TIMEOUT",
+    "r": 1.0188,
+    "r_gross": 1.0901,
     "cost_r": 0.0713,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
+    "reason": "",
     "stage": 1,
     "events": [
      {
       "t": "2026-12-21T09:42:00+00:00",
       "ev": "FILL @ 0.7635"
+     },
+     {
+      "t": "2026-12-21T21:42:00+00:00",
+      "ev": "TIMEOUT"
      }
     ],
-    "mtm": true,
-    "candles_checked": 587
+    "mtm": false,
+    "candles_checked": 963
+   }
+  },
+  "1cfc0e52ae42": {
+   "id": "1cfc0e52ae42",
+   "symbol": "HYPE/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "PENDING LIMIT",
+   "state": "PENDING",
+   "created_at": "2026-12-22T01:45:28+00:00",
+   "price_at_signal": 64.43,
+   "expires_at": "2026-12-22T04:45:28+00:00",
+   "level": 65.03750000000001,
+   "zone": [
+    64.71422203572327,
+    65.19913898213838
+   ],
+   "atr1": 0.808194910691849,
+   "entry": 64.95668050893083,
+   "stop": 66.16409745534592,
+   "stop_pct": 1.8588033393256411,
+   "cost_r": 0.06455766323485035,
+   "tp1": 63.0,
+   "tp1_source": "level bulat",
+   "tp2": 62.0,
+   "tp2_source": "level bulat",
+   "rr1": 1.6205508086832412,
+   "rr2": 2.448765124350311,
+   "blended_rr": 2.034657966516776,
+   "tp1_close_pct": 50.0,
+   "be_stop": 64.92420216867636,
+   "score": 8.5,
+   "max_score": 12.5,
+   "grade": "A",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 4h x8 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias SHORT (skor -2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 4h x8 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "SHORT",
+   "bias_score": -2.0,
+   "warnings": [],
+   "plan_hash": "6b9f6a032c70",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
