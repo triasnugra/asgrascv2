@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T08:24:45+00:00",
+ "updated": "2026-12-22T16:02:00+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -3060,7 +3060,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "OPEN",
+   "state": "SL",
    "created_at": "2026-12-22T01:45:28+00:00",
    "price_at_signal": 64.43,
    "expires_at": "2026-12-22T04:45:28+00:00",
@@ -3134,22 +3134,26 @@
    "result": {
     "fill_time": "2026-12-22T02:25:00+00:00",
     "fill_price": 64.95668050893083,
-    "end_time": null,
-    "outcome": "",
-    "r": 0.6781,
-    "r_gross": 0.7426,
+    "end_time": "2026-12-22T10:35:00+00:00",
+    "outcome": "SL",
+    "r": -1.0646,
+    "r_gross": -1.0,
     "cost_r": 0.0646,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
+    "reason": "",
     "stage": 1,
     "events": [
      {
       "t": "2026-12-22T02:25:00+00:00",
       "ev": "FILL @ 64.95668050893083"
+     },
+     {
+      "t": "2026-12-22T10:35:00+00:00",
+      "ev": "SL"
      }
     ],
-    "mtm": true,
-    "candles_checked": 398
+    "mtm": false,
+    "candles_checked": 856
    }
   },
   "275eae284699": {
@@ -3159,7 +3163,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "OPEN",
    "created_at": "2026-12-22T06:38:23+00:00",
    "price_at_signal": 56.98,
    "expires_at": "2026-12-22T09:38:23+00:00",
@@ -3225,19 +3229,24 @@
    "warnings": [],
    "plan_hash": "6732d6d92f63",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
+    "fill_time": "2026-12-22T08:37:00+00:00",
+    "fill_price": 57.399363446918,
     "end_time": null,
     "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "r": -0.2824,
+    "r_gross": -0.2268,
+    "cost_r": 0.0557,
     "ambiguous": false,
-    "reason": "",
-    "stage": 0,
-    "events": [],
-    "mtm": false,
-    "candles_checked": 105
+    "reason": "posisi terbuka (mark-to-market)",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2026-12-22T08:37:00+00:00",
+      "ev": "FILL @ 57.399363446918"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 563
    }
   }
  },
