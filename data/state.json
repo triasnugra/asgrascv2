@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T15:27:46+00:00",
+ "updated": "2026-12-23T20:51:14+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -3456,7 +3456,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "OPEN",
+   "state": "TIMEOUT",
    "created_at": "2026-12-23T07:51:15+00:00",
    "price_at_signal": 59.15,
    "expires_at": "2026-12-23T10:51:15+00:00",
@@ -3524,22 +3524,26 @@
    "result": {
     "fill_time": "2026-12-23T07:52:00+00:00",
     "fill_price": 59.14,
-    "end_time": null,
-    "outcome": "",
-    "r": -0.4772,
-    "r_gross": -0.4404,
+    "end_time": "2026-12-23T19:52:00+00:00",
+    "outcome": "TIMEOUT",
+    "r": 0.1238,
+    "r_gross": 0.1606,
     "cost_r": 0.0368,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
+    "reason": "",
     "stage": 1,
     "events": [
      {
       "t": "2026-12-23T07:52:00+00:00",
       "ev": "FILL @ 59.14"
+     },
+     {
+      "t": "2026-12-23T19:52:00+00:00",
+      "ev": "TIMEOUT"
      }
     ],
-    "mtm": true,
-    "candles_checked": 455
+    "mtm": false,
+    "candles_checked": 779
    }
   },
   "b0752d4316da": {
@@ -3549,7 +3553,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "OPEN",
+   "state": "SL",
    "created_at": "2026-12-23T07:51:15+00:00",
    "price_at_signal": 2.159,
    "expires_at": "2026-12-23T10:51:15+00:00",
@@ -3623,22 +3627,26 @@
    "result": {
     "fill_time": "2026-12-23T07:52:00+00:00",
     "fill_price": 2.158,
-    "end_time": null,
-    "outcome": "",
-    "r": 0.4747,
-    "r_gross": 0.5321,
+    "end_time": "2026-12-23T18:11:00+00:00",
+    "outcome": "SL",
+    "r": -1.0574,
+    "r_gross": -1.0,
     "cost_r": 0.0574,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
+    "reason": "",
     "stage": 1,
     "events": [
      {
       "t": "2026-12-23T07:52:00+00:00",
       "ev": "FILL @ 2.158"
+     },
+     {
+      "t": "2026-12-23T18:11:00+00:00",
+      "ev": "SL"
      }
     ],
-    "mtm": true,
-    "candles_checked": 455
+    "mtm": false,
+    "candles_checked": 779
    }
   },
   "78ed4e0ba6da": {
@@ -3736,6 +3744,94 @@
     ],
     "mtm": false,
     "candles_checked": 455
+   }
+  },
+  "4baf00b01cc2": {
+   "id": "4baf00b01cc2",
+   "symbol": "BNB/USDT",
+   "direction": "LONG",
+   "trigger": "T3B_IMPULS_PULLBACK",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-23T20:51:14+00:00",
+   "price_at_signal": 454.8,
+   "expires_at": "2026-12-23T23:51:14+00:00",
+   "level": 451.7375,
+   "zone": [
+    447.625,
+    455.85
+   ],
+   "atr1": 3.632891162930761,
+   "entry": 454.8,
+   "stop": 444.6241544185346,
+   "stop_pct": 2.237433065405763,
+   "cost_r": 0.05363288933885393,
+   "tp1": 472.3,
+   "tp1_source": "S/R 1h x1",
+   "tp2": 480.0,
+   "tp2_source": "level bulat",
+   "rr1": 1.719758801359469,
+   "rr2": 2.476452673957634,
+   "blended_rr": 2.0981057376585515,
+   "tp1_close_pct": 50.0,
+   "be_stop": 455.0274,
+   "score": 6.5,
+   "max_score": 12.5,
+   "grade": "C",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi",
+     "group": "trigger"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi"
+   ],
+   "bias": "NEUTRAL",
+   "bias_score": 1.0,
+   "warnings": [],
+   "plan_hash": "a56facfa0278",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
