@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T05:53:23+00:00",
+ "updated": "2026-12-23T07:51:15+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -3325,6 +3325,370 @@
    "bias_score": 2.0,
    "warnings": [],
    "plan_hash": "44c3689c6fcf",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 117
+   }
+  },
+  "77f68a2f2f6c": {
+   "id": "77f68a2f2f6c",
+   "symbol": "XRP/USDT",
+   "direction": "LONG",
+   "trigger": "T3B_IMPULS_PULLBACK",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-23T07:51:15+00:00",
+   "price_at_signal": 0.7727,
+   "expires_at": "2026-12-23T10:51:15+00:00",
+   "level": 0.7668,
+   "zone": [
+    0.7599,
+    0.7737
+   ],
+   "atr1": 0.008684468987551285,
+   "entry": 0.7727,
+   "stop": 0.7535705655062243,
+   "stop_pct": 2.4756612519445835,
+   "cost_r": 0.048471898126507554,
+   "tp1": 0.816975,
+   "tp1_source": "S/R 1h x4",
+   "tp2": 0.8344,
+   "tp2_source": "S/R 1h x1",
+   "rr1": 2.3144960199636766,
+   "rr2": 3.2253959216659274,
+   "blended_rr": 2.7699459708148018,
+   "tp1_close_pct": 50.0,
+   "be_stop": 0.77308635,
+   "score": 8.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +3.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat",
+     "group": "level"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 2.31",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi"
+   ],
+   "bias": "LONG",
+   "bias_score": 3.0,
+   "warnings": [],
+   "plan_hash": "4f1ebd122bfd",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
+   }
+  },
+  "4647bf6a6fe8": {
+   "id": "4647bf6a6fe8",
+   "symbol": "SOL/USDT",
+   "direction": "LONG",
+   "trigger": "T3B_IMPULS_PULLBACK",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-23T07:51:15+00:00",
+   "price_at_signal": 59.15,
+   "expires_at": "2026-12-23T10:51:15+00:00",
+   "level": 58.615,
+   "zone": [
+    57.84,
+    59.39
+   ],
+   "atr1": 0.8137350925144246,
+   "entry": 59.15,
+   "stop": 57.20993245374279,
+   "stop_pct": 3.279911320806781,
+   "cost_r": 0.03658635501476998,
+   "tp1": 62.145714285714284,
+   "tp1_source": "S/R 4h x7",
+   "tp2": 63.120000000000005,
+   "tp2_source": "S/R 1h x2",
+   "rr1": 1.5441288585511541,
+   "rr2": 2.04632050448911,
+   "blended_rr": 1.795224681520132,
+   "tp1_close_pct": 50.0,
+   "be_stop": 59.179575,
+   "score": 7.5,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi"
+   ],
+   "bias": "LONG",
+   "bias_score": 2.0,
+   "warnings": [],
+   "plan_hash": "113f1a692db3",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
+   }
+  },
+  "b0752d4316da": {
+   "id": "b0752d4316da",
+   "symbol": "NEAR/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-23T07:51:15+00:00",
+   "price_at_signal": 2.159,
+   "expires_at": "2026-12-23T10:51:15+00:00",
+   "level": 2.1483333333333334,
+   "zone": [
+    2.1322529680997486,
+    2.1563735159501256
+   ],
+   "atr1": 0.04020091308396196,
+   "entry": 2.1563735159501256,
+   "stop": 2.2031004565419807,
+   "stop_pct": 2.166922392907735,
+   "cost_r": 0.05537807924859516,
+   "tp1": 2.0,
+   "tp1_source": "level bulat",
+   "tp2": 1.9000000000000001,
+   "tp2_source": "level bulat",
+   "rr1": 3.346538719836128,
+   "rr2": 5.486631752535784,
+   "blended_rr": 4.416585236185956,
+   "tp1_close_pct": 50.0,
+   "be_stop": 2.1552953291921506,
+   "score": 7.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x3 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "FVG, S/R",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 3.35",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x3 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "NEUTRAL",
+   "bias_score": 1.0,
+   "warnings": [],
+   "plan_hash": "f3e90111df29",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
+   }
+  },
+  "78ed4e0ba6da": {
+   "id": "78ed4e0ba6da",
+   "symbol": "BTC/USDT",
+   "direction": "LONG",
+   "trigger": "T2_BREAK_RETEST",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-23T07:51:15+00:00",
+   "price_at_signal": 47437.3,
+   "expires_at": "2026-12-23T10:51:15+00:00",
+   "level": 47330.98666666667,
+   "zone": [
+    47213.11607836508,
+    47566.72784326986
+   ],
+   "atr1": 589.352941507966,
+   "entry": 47437.3,
+   "stop": 46403.68352924602,
+   "stop_pct": 2.178910837577152,
+   "cost_r": 0.05507338709345006,
+   "tp1": 49000.0,
+   "tp1_source": "level bulat",
+   "tp2": 49588.0,
+   "tp2_source": "S/R 1h x1",
+   "rr1": 1.5118760625593195,
+   "rr2": 2.080752446244532,
+   "blended_rr": 1.7963142544019257,
+   "tp1_close_pct": 50.0,
+   "be_stop": 47461.018650000005,
+   "score": 7.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "retest level yang di-breakout (close+volume), reaksi 15m terkonfirmasi",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "lonjakan volume",
+     "points": 1.0,
+     "note": "volume di atas rata-rata",
+     "group": "konfirmasi"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "pola candle",
+     "points": 0.5,
+     "note": "bull_pin",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "retest level yang di-breakout (close+volume), reaksi 15m terkonfirmasi"
+   ],
+   "bias": "LONG",
+   "bias_score": 2.0,
+   "warnings": [],
+   "plan_hash": "37dc4a3a3f26",
    "result": {
     "fill_time": null,
     "fill_price": null,
