@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T07:51:15+00:00",
+ "updated": "2026-12-23T15:27:46+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -3260,7 +3260,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "EXPIRED",
    "created_at": "2026-12-23T05:53:23+00:00",
    "price_at_signal": 65.84,
    "expires_at": "2026-12-23T08:53:23+00:00",
@@ -3328,17 +3328,22 @@
    "result": {
     "fill_time": null,
     "fill_price": null,
-    "end_time": null,
-    "outcome": "",
+    "end_time": "2026-12-23T08:53:23+00:00",
+    "outcome": "EXPIRED",
     "r": null,
     "r_gross": null,
     "cost_r": null,
     "ambiguous": false,
-    "reason": "",
+    "reason": "pending kedaluwarsa",
     "stage": 0,
-    "events": [],
+    "events": [
+     {
+      "t": "2026-12-23T08:53:23+00:00",
+      "ev": "EXPIRED: pending kedaluwarsa"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 117
+    "candles_checked": 573
    }
   },
   "77f68a2f2f6c": {
@@ -3348,7 +3353,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "SL",
    "created_at": "2026-12-23T07:51:15+00:00",
    "price_at_signal": 0.7727,
    "expires_at": "2026-12-23T10:51:15+00:00",
@@ -3420,19 +3425,28 @@
    "warnings": [],
    "plan_hash": "4f1ebd122bfd",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
-    "end_time": null,
-    "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "fill_time": "2026-12-23T07:52:00+00:00",
+    "fill_price": 0.7735,
+    "end_time": "2026-12-23T15:20:00+00:00",
+    "outcome": "SL",
+    "r": -1.0466,
+    "r_gross": -1.0,
+    "cost_r": 0.0466,
     "ambiguous": false,
     "reason": "",
-    "stage": 0,
-    "events": [],
+    "stage": 1,
+    "events": [
+     {
+      "t": "2026-12-23T07:52:00+00:00",
+      "ev": "FILL @ 0.7735"
+     },
+     {
+      "t": "2026-12-23T15:20:00+00:00",
+      "ev": "SL"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 0
+    "candles_checked": 455
    }
   },
   "4647bf6a6fe8": {
@@ -3442,7 +3456,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "OPEN",
    "created_at": "2026-12-23T07:51:15+00:00",
    "price_at_signal": 59.15,
    "expires_at": "2026-12-23T10:51:15+00:00",
@@ -3508,19 +3522,24 @@
    "warnings": [],
    "plan_hash": "113f1a692db3",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
+    "fill_time": "2026-12-23T07:52:00+00:00",
+    "fill_price": 59.14,
     "end_time": null,
     "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "r": -0.4772,
+    "r_gross": -0.4404,
+    "cost_r": 0.0368,
     "ambiguous": false,
-    "reason": "",
-    "stage": 0,
-    "events": [],
-    "mtm": false,
-    "candles_checked": 0
+    "reason": "posisi terbuka (mark-to-market)",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2026-12-23T07:52:00+00:00",
+      "ev": "FILL @ 59.14"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 455
    }
   },
   "b0752d4316da": {
@@ -3530,7 +3549,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "OPEN",
    "created_at": "2026-12-23T07:51:15+00:00",
    "price_at_signal": 2.159,
    "expires_at": "2026-12-23T10:51:15+00:00",
@@ -3602,19 +3621,24 @@
    "warnings": [],
    "plan_hash": "f3e90111df29",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
+    "fill_time": "2026-12-23T07:52:00+00:00",
+    "fill_price": 2.158,
     "end_time": null,
     "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "r": 0.4747,
+    "r_gross": 0.5321,
+    "cost_r": 0.0574,
     "ambiguous": false,
-    "reason": "",
-    "stage": 0,
-    "events": [],
-    "mtm": false,
-    "candles_checked": 0
+    "reason": "posisi terbuka (mark-to-market)",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2026-12-23T07:52:00+00:00",
+      "ev": "FILL @ 2.158"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 455
    }
   },
   "78ed4e0ba6da": {
@@ -3624,7 +3648,7 @@
    "trigger": "T2_BREAK_RETEST",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "SL",
    "created_at": "2026-12-23T07:51:15+00:00",
    "price_at_signal": 47437.3,
    "expires_at": "2026-12-23T10:51:15+00:00",
@@ -3690,19 +3714,28 @@
    "warnings": [],
    "plan_hash": "37dc4a3a3f26",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
-    "end_time": null,
-    "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "fill_time": "2026-12-23T07:52:00+00:00",
+    "fill_price": 47358.38,
+    "end_time": "2026-12-23T14:35:00+00:00",
+    "outcome": "SL",
+    "r": -1.0595,
+    "r_gross": -1.0,
+    "cost_r": 0.0595,
     "ambiguous": false,
     "reason": "",
-    "stage": 0,
-    "events": [],
+    "stage": 1,
+    "events": [
+     {
+      "t": "2026-12-23T07:52:00+00:00",
+      "ev": "FILL @ 47358.38"
+     },
+     {
+      "t": "2026-12-23T14:35:00+00:00",
+      "ev": "SL"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 0
+    "candles_checked": 455
    }
   }
  },
