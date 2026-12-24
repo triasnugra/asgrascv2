@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T05:57:12+00:00",
+ "updated": "2026-12-24T07:25:17+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -3823,8 +3823,8 @@
     "fill_price": 454.0,
     "end_time": null,
     "outcome": "",
-    "r": 0.3579,
-    "r_gross": 0.416,
+    "r": 0.4112,
+    "r_gross": 0.4693,
     "cost_r": 0.0581,
     "ambiguous": false,
     "reason": "posisi terbuka (mark-to-market)",
@@ -3836,7 +3836,101 @@
      }
     ],
     "mtm": true,
-    "candles_checked": 545
+    "candles_checked": 633
+   }
+  },
+  "7104ee0ddf3d": {
+   "id": "7104ee0ddf3d",
+   "symbol": "ETH/USDT",
+   "direction": "LONG",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-24T07:25:17+00:00",
+   "price_at_signal": 1544.46,
+   "expires_at": "2026-12-24T10:25:17+00:00",
+   "level": 1539.155,
+   "zone": [
+    1536.4335260298103,
+    1544.5979479403795
+   ],
+   "atr1": 13.607369850948693,
+   "entry": 1544.46,
+   "stop": 1519.2163150745257,
+   "stop_pct": 1.634466734358567,
+   "cost_r": 0.07341844130409482,
+   "tp1": 1586.4766666666667,
+   "tp1_source": "range high",
+   "tp2": 1600.0,
+   "tp2_source": "level bulat",
+   "rr1": 1.664442683019946,
+   "rr2": 2.200154223282692,
+   "blended_rr": 1.932298453151319,
+   "tp1_close_pct": 50.0,
+   "be_stop": 1545.23223,
+   "score": 8.5,
+   "max_score": 12.5,
+   "grade": "A",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x10: retest + konfirmasi 15m",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +3.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "S/R",
+     "group": "level"
+    },
+    {
+     "label": "target = kolam likuiditas (equal highs/lows)",
+     "points": 1.0,
+     "note": "PROXY, bukan heatmap",
+     "group": "likuiditas"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x10: retest + konfirmasi 15m"
+   ],
+   "bias": "LONG",
+   "bias_score": 3.0,
+   "warnings": [],
+   "plan_hash": "162e51a7fb08",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
