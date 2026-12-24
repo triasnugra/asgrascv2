@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T14:59:52+00:00",
+ "updated": "2026-12-24T20:31:40+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -3850,7 +3850,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "OPEN",
+   "state": "TP2",
    "created_at": "2026-12-24T07:25:17+00:00",
    "price_at_signal": 1544.46,
    "expires_at": "2026-12-24T10:25:17+00:00",
@@ -3924,22 +3924,30 @@
    "result": {
     "fill_time": "2026-12-24T07:26:00+00:00",
     "fill_price": 1550.72,
-    "end_time": null,
-    "outcome": "",
-    "r": 0.7653,
-    "r_gross": 0.8243,
+    "end_time": "2026-12-24T15:13:00+00:00",
+    "outcome": "TP2",
+    "r": 1.2906,
+    "r_gross": 1.3496,
     "cost_r": 0.0591,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
-    "stage": 1,
+    "reason": "",
+    "stage": 2,
     "events": [
      {
       "t": "2026-12-24T07:26:00+00:00",
       "ev": "FILL @ 1550.72"
+     },
+     {
+      "t": "2026-12-24T15:08:00+00:00",
+      "ev": "TP1 (stop -> BE)"
+     },
+     {
+      "t": "2026-12-24T15:13:00+00:00",
+      "ev": "TP2"
      }
     ],
-    "mtm": true,
-    "candles_checked": 453
+    "mtm": false,
+    "candles_checked": 785
    }
   },
   "efb043f09d2b": {
@@ -3949,7 +3957,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "CANCELED",
    "created_at": "2026-12-24T14:59:52+00:00",
    "price_at_signal": 48472.48,
    "expires_at": "2026-12-24T17:59:52+00:00",
@@ -4020,6 +4028,93 @@
    "bias_score": 2.5,
    "warnings": [],
    "plan_hash": "28241f523fee",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": "2026-12-24T15:10:00+00:00",
+    "outcome": "CANCELED",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "TP1 tercapai sebelum entry terisi",
+    "stage": 0,
+    "events": [
+     {
+      "t": "2026-12-24T15:10:00+00:00",
+      "ev": "CANCELED: TP1 tercapai sebelum entry terisi"
+     }
+    ],
+    "mtm": false,
+    "candles_checked": 331
+   }
+  },
+  "50a6c4fae312": {
+   "id": "50a6c4fae312",
+   "symbol": "XRP/USDT",
+   "direction": "LONG",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-24T20:31:40+00:00",
+   "price_at_signal": 0.7959,
+   "expires_at": "2026-12-24T23:31:40+00:00",
+   "level": 0.7922000000000001,
+   "zone": [
+    0.7903712853747341,
+    0.795857429250532
+   ],
+   "atr1": 0.009143573126329865,
+   "entry": 0.795857429250532,
+   "stop": 0.7794282134368351,
+   "stop_pct": 2.0643415780095835,
+   "cost_r": 0.05812991477684751,
+   "tp1": 0.8255,
+   "tp1_source": "S/R 1h x1",
+   "tp2": 0.8344,
+   "tp2_source": "S/R 1h x1",
+   "rr1": 1.8042596241723923,
+   "rr2": 2.345977506567007,
+   "blended_rr": 2.0751185653696997,
+   "tp1_close_pct": 50.0,
+   "be_stop": 0.7962553579651573,
+   "score": 7.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 4h x11 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +4.5)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat, S/R",
+     "group": "level"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 4h x11 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "LONG",
+   "bias_score": 4.5,
+   "warnings": [],
+   "plan_hash": "ad5ecd31ca9a",
    "result": {
     "fill_time": null,
     "fill_price": null,
