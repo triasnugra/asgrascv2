@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T01:06:39+00:00",
+ "updated": "2026-12-24T05:56:43+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -3823,8 +3823,8 @@
     "fill_price": 454.0,
     "end_time": null,
     "outcome": "",
-    "r": -0.1328,
-    "r_gross": -0.0747,
+    "r": 0.3365,
+    "r_gross": 0.3946,
     "cost_r": 0.0581,
     "ambiguous": false,
     "reason": "posisi terbuka (mark-to-market)",
@@ -3836,7 +3836,7 @@
      }
     ],
     "mtm": true,
-    "candles_checked": 254
+    "candles_checked": 544
    }
   }
  },
