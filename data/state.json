@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T05:51:47+00:00",
+ "updated": "2026-12-25T05:52:20+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -4120,8 +4120,8 @@
     "fill_price": 0.7963,
     "end_time": null,
     "outcome": "",
-    "r": 1.1999,
-    "r_gross": 1.2565,
+    "r": 1.2177,
+    "r_gross": 1.2743,
     "cost_r": 0.0566,
     "ambiguous": false,
     "reason": "posisi terbuka (mark-to-market)",
@@ -4133,7 +4133,7 @@
      }
     ],
     "mtm": true,
-    "candles_checked": 559
+    "candles_checked": 560
    }
   },
   "a76866448dca": {
@@ -4233,6 +4233,100 @@
     ],
     "mtm": false,
     "candles_checked": 304
+   }
+  },
+  "6b012e675fb3": {
+   "id": "6b012e675fb3",
+   "symbol": "SOL/USDT",
+   "direction": "LONG",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "PENDING LIMIT",
+   "state": "PENDING",
+   "created_at": "2026-12-25T05:52:20+00:00",
+   "price_at_signal": 61.67,
+   "expires_at": "2026-12-25T08:52:20+00:00",
+   "level": 61.16,
+   "zone": [
+    61.04608424566559,
+    61.38783150866881
+   ],
+   "atr1": 0.5695787716720275,
+   "entry": 61.2169578771672,
+   "stop": 59.81521061416399,
+   "stop_pct": 2.2898022241089424,
+   "cost_r": 0.05240627279358024,
+   "tp1": 64.0,
+   "tp1_source": "level bulat",
+   "tp2": 65.0,
+   "tp2_source": "level bulat",
+   "rr1": 1.985409350377617,
+   "rr2": 2.6988047151436767,
+   "blended_rr": 2.342107032760647,
+   "tp1_close_pct": 50.0,
+   "be_stop": 61.24756635610578,
+   "score": 8.5,
+   "max_score": 12.5,
+   "grade": "A",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x1 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +4.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x1 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "LONG",
+   "bias_score": 4.0,
+   "warnings": [],
+   "plan_hash": "7d8e0b678c69",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
