@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T05:52:20+00:00",
+ "updated": "2026-12-25T07:20:17+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -4120,8 +4120,8 @@
     "fill_price": 0.7963,
     "end_time": null,
     "outcome": "",
-    "r": 1.2177,
-    "r_gross": 1.2743,
+    "r": 1.1821,
+    "r_gross": 1.2388,
     "cost_r": 0.0566,
     "ambiguous": false,
     "reason": "posisi terbuka (mark-to-market)",
@@ -4133,7 +4133,7 @@
      }
     ],
     "mtm": true,
-    "candles_checked": 560
+    "candles_checked": 648
    }
   },
   "a76866448dca": {
@@ -4313,6 +4313,94 @@
    "bias_score": 4.0,
    "warnings": [],
    "plan_hash": "7d8e0b678c69",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 87
+   }
+  },
+  "db622e8f32cb": {
+   "id": "db622e8f32cb",
+   "symbol": "BTC/USDT",
+   "direction": "LONG",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-25T07:20:17+00:00",
+   "price_at_signal": 49780.05,
+   "expires_at": "2026-12-25T10:20:17+00:00",
+   "level": 49588.0,
+   "zone": [
+    49503.732005637255,
+    49756.53598872548
+   ],
+   "atr1": 421.33997181371166,
+   "entry": 49756.53598872548,
+   "stop": 48990.150014093146,
+   "stop_pct": 1.5402719650861432,
+   "cost_r": 0.07790831925794918,
+   "tp1": 51000.0,
+   "tp1_source": "level bulat",
+   "tp2": 52000.0,
+   "tp2_source": "level bulat",
+   "rr1": 1.6225036110180049,
+   "rr2": 2.9273291598933446,
+   "blended_rr": 2.2749163854556747,
+   "tp1_close_pct": 50.0,
+   "be_stop": 49781.41425671984,
+   "score": 7.5,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x1 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +3.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "FVG, S/R",
+     "group": "level"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x1 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "LONG",
+   "bias_score": 3.0,
+   "warnings": [],
+   "plan_hash": "f43892a95493",
    "result": {
     "fill_time": null,
     "fill_price": null,
