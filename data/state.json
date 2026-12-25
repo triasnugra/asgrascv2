@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T07:20:17+00:00",
+ "updated": "2026-12-25T14:59:02+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -4056,7 +4056,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "OPEN",
+   "state": "TIMEOUT",
    "created_at": "2026-12-24T20:31:40+00:00",
    "price_at_signal": 0.7959,
    "expires_at": "2026-12-24T23:31:40+00:00",
@@ -4116,24 +4116,32 @@
    "warnings": [],
    "plan_hash": "ad5ecd31ca9a",
    "result": {
-    "fill_time": "2026-12-24T20:32:00+00:00",
-    "fill_price": 0.7963,
-    "end_time": null,
-    "outcome": "",
-    "r": 1.1821,
-    "r_gross": 1.2388,
-    "cost_r": 0.0566,
+    "fill_time": "2026-12-24T22:19:00+00:00",
+    "fill_price": 0.805,
+    "end_time": "2026-12-25T10:19:00+00:00",
+    "outcome": "TIMEOUT",
+    "r": 0.7463,
+    "r_gross": 0.7841,
+    "cost_r": 0.0378,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
-    "stage": 1,
+    "reason": "",
+    "stage": 2,
     "events": [
      {
-      "t": "2026-12-24T20:32:00+00:00",
-      "ev": "FILL @ 0.7963"
+      "t": "2026-12-24T22:19:00+00:00",
+      "ev": "FILL @ 0.805"
+     },
+     {
+      "t": "2026-12-25T10:11:00+00:00",
+      "ev": "TP1 (stop -> BE)"
+     },
+     {
+      "t": "2026-12-25T10:19:00+00:00",
+      "ev": "TIMEOUT"
      }
     ],
-    "mtm": true,
-    "candles_checked": 648
+    "mtm": false,
+    "candles_checked": 1000
    }
   },
   "a76866448dca": {
@@ -4242,7 +4250,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "EXPIRED",
    "created_at": "2026-12-25T05:52:20+00:00",
    "price_at_signal": 61.67,
    "expires_at": "2026-12-25T08:52:20+00:00",
@@ -4316,17 +4324,22 @@
    "result": {
     "fill_time": null,
     "fill_price": null,
-    "end_time": null,
-    "outcome": "",
+    "end_time": "2026-12-25T08:52:20+00:00",
+    "outcome": "EXPIRED",
     "r": null,
     "r_gross": null,
     "cost_r": null,
     "ambiguous": false,
-    "reason": "",
+    "reason": "pending kedaluwarsa",
     "stage": 0,
-    "events": [],
+    "events": [
+     {
+      "t": "2026-12-25T08:52:20+00:00",
+      "ev": "EXPIRED: pending kedaluwarsa"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 87
+    "candles_checked": 546
    }
   },
   "db622e8f32cb": {
@@ -4336,7 +4349,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "OPEN",
    "created_at": "2026-12-25T07:20:17+00:00",
    "price_at_signal": 49780.05,
    "expires_at": "2026-12-25T10:20:17+00:00",
@@ -4401,6 +4414,93 @@
    "bias_score": 3.0,
    "warnings": [],
    "plan_hash": "f43892a95493",
+   "result": {
+    "fill_time": "2026-12-25T07:21:00+00:00",
+    "fill_price": 49793.51,
+    "end_time": null,
+    "outcome": "",
+    "r": -0.4902,
+    "r_gross": -0.4158,
+    "cost_r": 0.0744,
+    "ambiguous": false,
+    "reason": "posisi terbuka (mark-to-market)",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2026-12-25T07:21:00+00:00",
+      "ev": "FILL @ 49793.51"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 458
+   }
+  },
+  "be09b8c18f58": {
+   "id": "be09b8c18f58",
+   "symbol": "ETH/USDT",
+   "direction": "LONG",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-25T14:59:02+00:00",
+   "price_at_signal": 1580.87,
+   "expires_at": "2026-12-25T17:59:02+00:00",
+   "level": 1573.54,
+   "zone": [
+    1570.364247662531,
+    1579.891504674938
+   ],
+   "atr1": 15.878761687345014,
+   "entry": 1579.891504674938,
+   "stop": 1549.5706191563274,
+   "stop_pct": 1.9191751730350037,
+   "cost_r": 0.06252686137567669,
+   "tp1": 1625.73,
+   "tp1_source": "S/R 1h x1",
+   "tp2": 1700.0,
+   "tp2_source": "level bulat",
+   "rr1": 1.5117795717716402,
+   "rr2": 3.9612462918123206,
+   "blended_rr": 2.7365129317919803,
+   "tp1_close_pct": 50.0,
+   "be_stop": 1580.6814504272754,
+   "score": 7.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x3 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +3.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "S/R",
+     "group": "level"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x3 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "LONG",
+   "bias_score": 3.0,
+   "warnings": [],
+   "plan_hash": "9d584ead0561",
    "result": {
     "fill_time": null,
     "fill_price": null,
