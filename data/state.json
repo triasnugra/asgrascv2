@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T15:00:23+00:00",
+ "updated": "2026-12-27T19:36:07+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -4528,6 +4528,102 @@
     ],
     "mtm": false,
     "candles_checked": 884
+   }
+  },
+  "ff38c40282e3": {
+   "id": "ff38c40282e3",
+   "symbol": "ZEC/USDT",
+   "direction": "LONG",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-27T19:36:07+00:00",
+   "price_at_signal": 825.4,
+   "expires_at": "2026-12-27T22:36:07+00:00",
+   "level": 820.45,
+   "zone": [
+    818.4099539659865,
+    824.5300920680272
+   ],
+   "atr1": 10.200230170068048,
+   "entry": 824.5300920680272,
+   "stop": 802.1998849149659,
+   "stop_pct": 2.7082343467967696,
+   "cost_r": 0.044309311763191,
+   "tp1": 860.0,
+   "tp1_source": "level bulat",
+   "tp2": 892.82,
+   "tp2_source": "S/R 4h x3",
+   "rr1": 1.5884271779856765,
+   "rr2": 3.0581851508981948,
+   "blended_rr": 2.3233061644419357,
+   "tp1_close_pct": 50.0,
+   "be_stop": 824.9423571140612,
+   "score": 8.5,
+   "max_score": 12.5,
+   "grade": "A",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim range high (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +2.5)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "FVG, level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "reclaim range high (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "LONG",
+   "bias_score": 2.5,
+   "warnings": [
+    "gate: akhir pekan (volume rendah) mode=tighten"
+   ],
+   "plan_hash": "0e4525998fb7",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
