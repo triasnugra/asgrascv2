@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T03:03:33+00:00",
+ "updated": "2026-12-28T06:11:37+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -4642,7 +4642,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "EXPIRED",
    "created_at": "2026-12-28T03:03:33+00:00",
    "price_at_signal": 1559.19,
    "expires_at": "2026-12-28T06:03:33+00:00",
@@ -4716,17 +4716,22 @@
    "result": {
     "fill_time": null,
     "fill_price": null,
-    "end_time": null,
-    "outcome": "",
+    "end_time": "2026-12-28T06:03:33+00:00",
+    "outcome": "EXPIRED",
     "r": null,
     "r_gross": null,
     "cost_r": null,
     "ambiguous": false,
-    "reason": "",
+    "reason": "pending kedaluwarsa",
     "stage": 0,
-    "events": [],
+    "events": [
+     {
+      "t": "2026-12-28T06:03:33+00:00",
+      "ev": "EXPIRED: pending kedaluwarsa"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 0
+    "candles_checked": 187
    }
   },
   "c0a967cab392": {
@@ -4736,7 +4741,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "EXPIRED",
    "created_at": "2026-12-28T03:03:33+00:00",
    "price_at_signal": 48519.63,
    "expires_at": "2026-12-28T06:03:33+00:00",
@@ -4810,17 +4815,22 @@
    "result": {
     "fill_time": null,
     "fill_price": null,
-    "end_time": null,
-    "outcome": "",
+    "end_time": "2026-12-28T06:03:33+00:00",
+    "outcome": "EXPIRED",
     "r": null,
     "r_gross": null,
     "cost_r": null,
     "ambiguous": false,
-    "reason": "",
+    "reason": "pending kedaluwarsa",
     "stage": 0,
-    "events": [],
+    "events": [
+     {
+      "t": "2026-12-28T06:03:33+00:00",
+      "ev": "EXPIRED: pending kedaluwarsa"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 0
+    "candles_checked": 187
    }
   }
  },
