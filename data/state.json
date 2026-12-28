@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T23:16:11+00:00",
+ "updated": "2026-12-28T03:03:33+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -4633,6 +4633,194 @@
     ],
     "mtm": false,
     "candles_checked": 219
+   }
+  },
+  "f1ae90bef709": {
+   "id": "f1ae90bef709",
+   "symbol": "ETH/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "PENDING LIMIT",
+   "state": "PENDING",
+   "created_at": "2026-12-28T03:03:33+00:00",
+   "price_at_signal": 1559.19,
+   "expires_at": "2026-12-28T06:03:33+00:00",
+   "level": 1570.3636842105261,
+   "zone": [
+    1564.9829039136341,
+    1573.054074358972
+   ],
+   "atr1": 13.451950742229913,
+   "entry": 1569.018489136303,
+   "stop": 1595.275975371115,
+   "stop_pct": 1.6734975665752605,
+   "cost_r": 0.07170610964530695,
+   "tp1": 1509.25,
+   "tp1_source": "S/R 4h x14",
+   "tp2": 1477.571935483871,
+   "tp2_source": "S/R 1h x31",
+   "rr1": 2.2762456619728706,
+   "rr2": 3.482685007797628,
+   "blended_rr": 2.879465334885249,
+   "tp1_close_pct": 50.0,
+   "be_stop": 1568.2339798917349,
+   "score": 7.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x19 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "FVG, S/R",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 2.28",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x19 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "NEUTRAL",
+   "bias_score": 0.0,
+   "warnings": [],
+   "plan_hash": "3ac8f8707e69",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
+   }
+  },
+  "c0a967cab392": {
+   "id": "c0a967cab392",
+   "symbol": "BTC/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "PENDING LIMIT",
+   "state": "PENDING",
+   "created_at": "2026-12-28T03:03:33+00:00",
+   "price_at_signal": 48519.63,
+   "expires_at": "2026-12-28T06:03:33+00:00",
+   "level": 48724.85666666667,
+   "zone": [
+    48562.716365845845,
+    48805.92681707708
+   ],
+   "atr1": 405.3507520520595,
+   "entry": 48684.32159146146,
+   "stop": 49645.06537602603,
+   "stop_pct": 1.973415163564834,
+   "cost_r": 0.060808289211292235,
+   "tp1": 47000.0,
+   "tp1_source": "level bulat",
+   "tp2": 46105.787307692306,
+   "tp2_source": "S/R 1h x52",
+   "rr1": 1.7531433650906583,
+   "rr2": 2.683893796864694,
+   "blended_rr": 2.218518580977676,
+   "tp1_close_pct": 50.0,
+   "be_stop": 48659.979430665735,
+   "score": 7.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 1h x3 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "S/R",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "divergence RSI",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 1h x3 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "NEUTRAL",
+   "bias_score": -0.5,
+   "warnings": [],
+   "plan_hash": "88afccd6571d",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
