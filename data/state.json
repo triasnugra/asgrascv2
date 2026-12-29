@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T12:17:13+00:00",
+ "updated": "2026-12-29T20:16:41+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -4937,7 +4937,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "OPEN",
    "created_at": "2026-12-29T12:17:13+00:00",
    "price_at_signal": 0.7542,
    "expires_at": "2026-12-29T15:17:13+00:00",
@@ -5003,19 +5003,24 @@
    "warnings": [],
    "plan_hash": "714d66f3943d",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
+    "fill_time": "2026-12-29T12:18:00+00:00",
+    "fill_price": 0.7542,
     "end_time": null,
     "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "r": 0.2825,
+    "r_gross": 0.3499,
+    "cost_r": 0.0674,
     "ambiguous": false,
-    "reason": "",
-    "stage": 0,
-    "events": [],
-    "mtm": false,
-    "candles_checked": 0
+    "reason": "posisi terbuka (mark-to-market)",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2026-12-29T12:18:00+00:00",
+      "ev": "FILL @ 0.7542"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 478
    }
   }
  },
