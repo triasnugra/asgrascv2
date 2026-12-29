@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T06:59:07+00:00",
+ "updated": "2026-12-29T12:17:13+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -4928,6 +4928,94 @@
     ],
     "mtm": false,
     "candles_checked": 925
+   }
+  },
+  "24d2b631a99e": {
+   "id": "24d2b631a99e",
+   "symbol": "XRP/USDT",
+   "direction": "SHORT",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2026-12-29T12:17:13+00:00",
+   "price_at_signal": 0.7542,
+   "expires_at": "2026-12-29T15:17:13+00:00",
+   "level": 0.7566166666666666,
+   "zone": [
+    0.7542716421216842,
+    0.7577891789391579
+   ],
+   "atr1": 0.005862561362456065,
+   "entry": 0.7542716421216842,
+   "stop": 0.7676312806812281,
+   "stop_pct": 1.7711972469181931,
+   "cost_r": 0.06775078281585793,
+   "tp1": 0.7312000000000001,
+   "tp1_source": "S/R 1h x2",
+   "tp2": 0.72,
+   "tp2_source": "level bulat",
+   "rr1": 1.7269660416974446,
+   "rr2": 2.5653120755427237,
+   "blended_rr": 2.146139058620084,
+   "tp1_close_pct": 50.0,
+   "be_stop": 0.7538945063006234,
+   "score": 7.5,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 4h x6 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias SHORT (skor -2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "FVG, S/R",
+     "group": "level"
+    },
+    {
+     "label": "OBV searah",
+     "points": 0.5,
+     "note": "",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 4h x6 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "SHORT",
+   "bias_score": -2.0,
+   "warnings": [],
+   "plan_hash": "714d66f3943d",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
