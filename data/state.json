@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T12:06:32+00:00",
+ "updated": "2027-01-01T19:49:13+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -5232,7 +5232,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "OPEN",
+   "state": "TIMEOUT",
    "created_at": "2027-01-01T06:42:52+00:00",
    "price_at_signal": 70.52,
    "expires_at": "2027-01-01T09:42:52+00:00",
@@ -5300,22 +5300,30 @@
    "result": {
     "fill_time": "2027-01-01T06:43:00+00:00",
     "fill_price": 70.73,
-    "end_time": null,
-    "outcome": "",
-    "r": 0.5695,
-    "r_gross": 0.626,
+    "end_time": "2027-01-01T18:43:00+00:00",
+    "outcome": "TIMEOUT",
+    "r": 1.5584,
+    "r_gross": 1.615,
     "cost_r": 0.0565,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
-    "stage": 1,
+    "reason": "",
+    "stage": 2,
     "events": [
      {
       "t": "2027-01-01T06:43:00+00:00",
       "ev": "FILL @ 70.73"
+     },
+     {
+      "t": "2027-01-01T16:18:00+00:00",
+      "ev": "TP1 (stop -> BE)"
+     },
+     {
+      "t": "2027-01-01T18:43:00+00:00",
+      "ev": "TIMEOUT"
      }
     ],
-    "mtm": true,
-    "candles_checked": 323
+    "mtm": false,
+    "candles_checked": 786
    }
   },
   "4f26cc1403a4": {
@@ -5325,7 +5333,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "OPEN",
+   "state": "TIMEOUT",
    "created_at": "2027-01-01T06:42:52+00:00",
    "price_at_signal": 1601.29,
    "expires_at": "2027-01-01T09:42:52+00:00",
@@ -5387,22 +5395,114 @@
    "result": {
     "fill_time": "2027-01-01T06:43:00+00:00",
     "fill_price": 1603.44,
-    "end_time": null,
-    "outcome": "",
-    "r": 0.2631,
-    "r_gross": 0.316,
+    "end_time": "2027-01-01T18:43:00+00:00",
+    "outcome": "TIMEOUT",
+    "r": 0.3109,
+    "r_gross": 0.3638,
     "cost_r": 0.0529,
     "ambiguous": false,
-    "reason": "posisi terbuka (mark-to-market)",
+    "reason": "",
     "stage": 1,
     "events": [
      {
       "t": "2027-01-01T06:43:00+00:00",
       "ev": "FILL @ 1603.44"
+     },
+     {
+      "t": "2027-01-01T18:43:00+00:00",
+      "ev": "TIMEOUT"
      }
     ],
-    "mtm": true,
-    "candles_checked": 323
+    "mtm": false,
+    "candles_checked": 786
+   }
+  },
+  "ee67f1aa2d9e": {
+   "id": "ee67f1aa2d9e",
+   "symbol": "ZEC/USDT",
+   "direction": "LONG",
+   "trigger": "T3B_IMPULS_PULLBACK",
+   "trigger_tf": "1h",
+   "status": "PENDING LIMIT",
+   "state": "PENDING",
+   "created_at": "2027-01-01T19:49:13+00:00",
+   "price_at_signal": 1033.8,
+   "expires_at": "2027-01-01T22:49:13+00:00",
+   "level": 1023.875,
+   "zone": [
+    1016.05,
+    1031.7
+   ],
+   "atr1": 17.51856155963478,
+   "entry": 1023.875,
+   "stop": 1005.0371192201826,
+   "stop_pct": 1.839861387358554,
+   "cost_r": 0.0652223046934428,
+   "tp1": 1065.9,
+   "tp1_source": "S/R 1h x2",
+   "tp2": 1078.1,
+   "tp2_source": "S/R 4h x1",
+   "rr1": 2.2308772675228417,
+   "rr2": 2.878508502829878,
+   "blended_rr": 2.55469288517636,
+   "tp1_close_pct": 50.0,
+   "be_stop": 1024.3869375,
+   "score": 7.5,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "EMA flip",
+     "points": 1.0,
+     "note": "EMA26 H1 resistance/support berbalik",
+     "group": "indikator"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 2.23",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi"
+   ],
+   "bias": "LONG",
+   "bias_score": 2.0,
+   "warnings": [],
+   "plan_hash": "c3145737cacd",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
