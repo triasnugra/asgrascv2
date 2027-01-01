@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T06:42:52+00:00",
+ "updated": "2027-01-01T12:06:32+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -5232,7 +5232,7 @@
    "trigger": "T3_RECLAIM",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "OPEN",
    "created_at": "2027-01-01T06:42:52+00:00",
    "price_at_signal": 70.52,
    "expires_at": "2027-01-01T09:42:52+00:00",
@@ -5298,19 +5298,24 @@
    "warnings": [],
    "plan_hash": "dbce3faba9e6",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
+    "fill_time": "2027-01-01T06:43:00+00:00",
+    "fill_price": 70.73,
     "end_time": null,
     "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "r": 0.5695,
+    "r_gross": 0.626,
+    "cost_r": 0.0565,
     "ambiguous": false,
-    "reason": "",
-    "stage": 0,
-    "events": [],
-    "mtm": false,
-    "candles_checked": 0
+    "reason": "posisi terbuka (mark-to-market)",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2027-01-01T06:43:00+00:00",
+      "ev": "FILL @ 70.73"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 323
    }
   },
   "4f26cc1403a4": {
@@ -5320,7 +5325,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "OPEN",
    "created_at": "2027-01-01T06:42:52+00:00",
    "price_at_signal": 1601.29,
    "expires_at": "2027-01-01T09:42:52+00:00",
@@ -5380,19 +5385,24 @@
    "warnings": [],
    "plan_hash": "a07f67ed3ac8",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
+    "fill_time": "2027-01-01T06:43:00+00:00",
+    "fill_price": 1603.44,
     "end_time": null,
     "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "r": 0.2631,
+    "r_gross": 0.316,
+    "cost_r": 0.0529,
     "ambiguous": false,
-    "reason": "",
-    "stage": 0,
-    "events": [],
-    "mtm": false,
-    "candles_checked": 0
+    "reason": "posisi terbuka (mark-to-market)",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2027-01-01T06:43:00+00:00",
+      "ev": "FILL @ 1603.44"
+     }
+    ],
+    "mtm": true,
+    "candles_checked": 323
    }
   }
  },
