@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T06:42:34+00:00",
+ "updated": "2027-01-01T06:42:52+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -5223,6 +5223,176 @@
     ],
     "mtm": false,
     "candles_checked": 281
+   }
+  },
+  "385f11b6db6a": {
+   "id": "385f11b6db6a",
+   "symbol": "HYPE/USDT",
+   "direction": "LONG",
+   "trigger": "T3_RECLAIM",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2027-01-01T06:42:52+00:00",
+   "price_at_signal": 70.52,
+   "expires_at": "2027-01-01T09:42:52+00:00",
+   "level": 70.18125,
+   "zone": [
+    70.03261538154888,
+    70.47851923690227
+   ],
+   "atr1": 0.7431730922556513,
+   "entry": 70.47851923690227,
+   "stop": 69.22841345387216,
+   "stop_pct": 1.7737401360946266,
+   "cost_r": 0.06765365318068112,
+   "tp1": 73.0,
+   "tp1_source": "level bulat",
+   "tp2": 74.0,
+   "tp2_source": "level bulat",
+   "rr1": 2.017013917802986,
+   "rr2": 2.8169462223925374,
+   "blended_rr": 2.416980070097762,
+   "tp1_close_pct": 50.0,
+   "be_stop": 70.51375849652072,
+   "score": 7.5,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "reclaim S/R 4h x8 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat, S/R",
+     "group": "level"
+    },
+    {
+     "label": "RR1 ideal",
+     "points": 0.5,
+     "note": "RR1 2.02",
+     "group": "risiko"
+    }
+   ],
+   "reasons": [
+    "reclaim S/R 4h x8 (>= 2 close H1 di sisi salah, lalu kembali); entry limit di retest"
+   ],
+   "bias": "LONG",
+   "bias_score": 2.0,
+   "warnings": [],
+   "plan_hash": "dbce3faba9e6",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
+   }
+  },
+  "4f26cc1403a4": {
+   "id": "4f26cc1403a4",
+   "symbol": "ETH/USDT",
+   "direction": "LONG",
+   "trigger": "T3B_IMPULS_PULLBACK",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2027-01-01T06:42:52+00:00",
+   "price_at_signal": 1601.29,
+   "expires_at": "2027-01-01T09:42:52+00:00",
+   "level": 1591.04375,
+   "zone": [
+    1577.2725,
+    1604.815
+   ],
+   "atr1": 12.517018862823027,
+   "entry": 1601.29,
+   "stop": 1567.0478705685885,
+   "stop_pct": 2.1384089972092197,
+   "cost_r": 0.0561164866761264,
+   "tp1": 1656.07,
+   "tp1_source": "range high",
+   "tp2": 1700.0,
+   "tp2_source": "level bulat",
+   "rr1": 1.5997836848822944,
+   "rr2": 2.8827062346610335,
+   "blended_rr": 2.241244959771664,
+   "tp1_close_pct": 50.0,
+   "be_stop": 1602.090645,
+   "score": 7.0,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "target = kolam likuiditas (equal highs/lows)",
+     "points": 1.0,
+     "note": "PROXY, bukan heatmap",
+     "group": "likuiditas"
+    }
+   ],
+   "reasons": [
+    "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi"
+   ],
+   "bias": "LONG",
+   "bias_score": 2.0,
+   "warnings": [],
+   "plan_hash": "a07f67ed3ac8",
+   "result": {
+    "fill_time": null,
+    "fill_price": null,
+    "end_time": null,
+    "outcome": "",
+    "r": null,
+    "r_gross": null,
+    "cost_r": null,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 0,
+    "events": [],
+    "mtm": false,
+    "candles_checked": 0
    }
   }
  },
