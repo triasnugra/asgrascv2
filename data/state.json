@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T19:49:13+00:00",
+ "updated": "2027-01-02T01:02:23+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -5424,7 +5424,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "PENDING LIMIT",
-   "state": "PENDING",
+   "state": "SL",
    "created_at": "2027-01-01T19:49:13+00:00",
    "price_at_signal": 1033.8,
    "expires_at": "2027-01-01T22:49:13+00:00",
@@ -5489,6 +5489,105 @@
    "bias_score": 2.0,
    "warnings": [],
    "plan_hash": "c3145737cacd",
+   "result": {
+    "fill_time": "2027-01-01T20:22:00+00:00",
+    "fill_price": 1023.875,
+    "end_time": "2027-01-01T21:19:00+00:00",
+    "outcome": "SL",
+    "r": -1.0652,
+    "r_gross": -1.0,
+    "cost_r": 0.0652,
+    "ambiguous": false,
+    "reason": "",
+    "stage": 1,
+    "events": [
+     {
+      "t": "2027-01-01T20:22:00+00:00",
+      "ev": "FILL @ 1023.875"
+     },
+     {
+      "t": "2027-01-01T21:19:00+00:00",
+      "ev": "SL"
+     }
+    ],
+    "mtm": false,
+    "candles_checked": 312
+   }
+  },
+  "b0a44f49021d": {
+   "id": "b0a44f49021d",
+   "symbol": "NEAR/USDT",
+   "direction": "LONG",
+   "trigger": "T3B_IMPULS_PULLBACK",
+   "trigger_tf": "1h",
+   "status": "ENTRY ZONE",
+   "state": "PENDING",
+   "created_at": "2027-01-02T01:02:23+00:00",
+   "price_at_signal": 2.574,
+   "expires_at": "2027-01-02T04:02:23+00:00",
+   "level": 2.57775,
+   "zone": [
+    2.5445,
+    2.611
+   ],
+   "atr1": 0.05404114309298598,
+   "entry": 2.574,
+   "stop": 2.507903428453507,
+   "stop_pct": 2.5678543724356153,
+   "cost_r": 0.04673162204528746,
+   "tp1": 2.691,
+   "tp1_source": "S/R 1h x2",
+   "tp2": 2.7380000000000004,
+   "tp2_source": "S/R 1h x2",
+   "rr1": 1.770137198685131,
+   "rr2": 2.4812179537125005,
+   "blended_rr": 2.125677576198816,
+   "tp1_close_pct": 50.0,
+   "be_stop": 2.575287,
+   "score": 7.5,
+   "max_score": 12.5,
+   "grade": "B",
+   "score_items": [
+    {
+     "label": "trigger terpenuhi",
+     "points": 3.0,
+     "note": "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi",
+     "group": "trigger"
+    },
+    {
+     "label": "bias searah",
+     "points": 2.0,
+     "note": "bias LONG (skor +2.0)",
+     "group": "bias"
+    },
+    {
+     "label": "level relatif segar",
+     "points": 1.0,
+     "note": "1 sentuhan sebelumnya",
+     "group": "level"
+    },
+    {
+     "label": "konfluensi level",
+     "points": 1.0,
+     "note": "level bulat",
+     "group": "level"
+    },
+    {
+     "label": "pola candle",
+     "points": 0.5,
+     "note": "bull_engulf",
+     "group": "indikator"
+    }
+   ],
+   "reasons": [
+    "momentum -> pullback ke zona fib 0.5-0.75, reaksi 15m terkonfirmasi"
+   ],
+   "bias": "LONG",
+   "bias_score": 2.0,
+   "warnings": [
+    "gate: akhir pekan (volume rendah) mode=tighten"
+   ],
+   "plan_hash": "97e0345dd542",
    "result": {
     "fill_time": null,
     "fill_price": null,
