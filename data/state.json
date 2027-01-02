@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-02T01:02:23+00:00",
+ "updated": "2027-01-02T05:58:21+00:00",
  "signals": {
   "38d138b0c1a3": {
    "id": "38d138b0c1a3",
@@ -5521,7 +5521,7 @@
    "trigger": "T3B_IMPULS_PULLBACK",
    "trigger_tf": "1h",
    "status": "ENTRY ZONE",
-   "state": "PENDING",
+   "state": "SL",
    "created_at": "2027-01-02T01:02:23+00:00",
    "price_at_signal": 2.574,
    "expires_at": "2027-01-02T04:02:23+00:00",
@@ -5589,19 +5589,28 @@
    ],
    "plan_hash": "97e0345dd542",
    "result": {
-    "fill_time": null,
-    "fill_price": null,
-    "end_time": null,
-    "outcome": "",
-    "r": null,
-    "r_gross": null,
-    "cost_r": null,
+    "fill_time": "2027-01-02T01:03:00+00:00",
+    "fill_price": 2.58,
+    "end_time": "2027-01-02T05:14:00+00:00",
+    "outcome": "SL",
+    "r": -1.0429,
+    "r_gross": -1.0,
+    "cost_r": 0.0429,
     "ambiguous": false,
     "reason": "",
-    "stage": 0,
-    "events": [],
+    "stage": 1,
+    "events": [
+     {
+      "t": "2027-01-02T01:03:00+00:00",
+      "ev": "FILL @ 2.58"
+     },
+     {
+      "t": "2027-01-02T05:14:00+00:00",
+      "ev": "SL"
+     }
+    ],
     "mtm": false,
-    "candles_checked": 0
+    "candles_checked": 295
    }
   }
  },
